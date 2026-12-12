@@ -1,0 +1,2 @@
+template = "pages/posts_show.html"
+collection = "posts"

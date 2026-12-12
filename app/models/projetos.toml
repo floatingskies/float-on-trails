@@ -1,0 +1,6 @@
+# Projetos: catálogo dos repositórios públicos, na ordem que eu escolhi.
+source = "content/projetos"
+route = "/projetos/:slug"
+sort_by = "ordem"
+order = "asc"
+title = "Projetos"

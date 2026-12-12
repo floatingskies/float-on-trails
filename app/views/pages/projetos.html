@@ -1,0 +1,28 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+<header class="page-head">
+  <p class="eyebrow">[ catálogo ]</p>
+  <h1>{{ page.title }}</h1>
+  <p class="lead">
+    Tudo que eu publiquei como código aberto: jogos, temas de Linux, ferramentas de
+    estudo, aplicativos e experimentos. Clique em um cartão para ver os detalhes.
+  </p>
+</header>
+
+<div class="cards">
+  {% for projeto in items %}
+  <article class="card">
+    <p class="card-cat">{{ projeto.categoria }}</p>
+    <h2 class="card-title"><a href="{{ url(projeto.url) }}">{{ projeto.title }}</a></h2>
+    <p class="card-stack">{{ projeto.stack }}</p>
+    <p class="card-text">{{ projeto.summary }}</p>
+  </article>
+  {% endfor %}
+</div>
+
+<p class="catalog-foot">
+  O código completo fica em
+  <a href="https://github.com/floatingskies">github.com/floatingskies</a>.
+</p>
+{% endblock %}

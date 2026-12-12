@@ -1,0 +1,37 @@
+# Site: Float on Trails
+base_url = "/"
+title = "Float on Trails"
+description = "Blog pessoal de Ariel \"Azzy\" Closs Novais (FloatingSkies): projetos, Linux, jogos e ferramentas leves."
+lang = "pt-BR"
+
+[[routes]]
+path = "/"
+controller = "home"
+title = "Início"
+nav = true
+
+[[routes]]
+path = "/posts"
+controller = "posts_index"
+title = "Posts"
+nav = true
+
+[[routes]]
+path = "/posts/:slug"
+controller = "posts_show"
+
+[[routes]]
+path = "/projetos"
+controller = "projetos_index"
+title = "Projetos"
+nav = true
+
+[[routes]]
+path = "/projetos/:slug"
+controller = "projetos_show"
+
+[[routes]]
+path = "/sobre"
+controller = "sobre"
+title = "Sobre"
+nav = true

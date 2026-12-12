@@ -1,0 +1,50 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">[ retro_mode: active · pt_BR · old, but not obsolete ]</p>
+  <h1>Oi, eu sou o Azzy.</h1>
+  <p class="lead">
+    Designer de interface, ex-desenvolvedor de jogos, <em>sysadmin</em> de fim de semana
+    e gente que gasta tempo demais escolhendo wallpaper. Escrevo sobre software leve,
+    Linux e as coisas que eu construo — quase sempre sem conta, sem nuvem e sem pressa.
+  </p>
+  <p class="hero-links">
+    <a class="btn" href="{{ url('/posts') }}">Ler os posts</a>
+    <a class="btn ghost" href="{{ url('/projetos') }}">Ver os projetos</a>
+  </p>
+</section>
+
+<section class="block">
+  <div class="section-head">
+    <h2>Escritos recentes</h2>
+    <a class="more" href="{{ url('/posts') }}">todos os posts →</a>
+  </div>
+  <ul class="post-list">
+    {% for post in items[:4] %}
+    <li class="post-item">
+      <p class="post-meta">
+        <time datetime="{{ post.date }}">{{ post.date }}</time>
+        {% if post.leitura %}<span class="dot">·</span>{{ post.leitura }} min de leitura{% endif %}
+      </p>
+      <h3 class="post-title"><a href="{{ url(post.url) }}">{{ post.title }}</a></h3>
+      <p class="post-summary">{{ post.summary }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="block panel">
+  <h2>O que eu construo</h2>
+  <p>
+    Jogos de navegador que rodam em qualquer máquina, temas e configurações de Linux
+    feitas à mão, ferramentas de estudo para ciências exatas e um aplicativo Android
+    que bloqueia chamadas indesejadas. O catálogo tem desde temas do Omarchy até um
+    mod de Pokémon FireRed.
+  </p>
+  <p class="panel-links">
+    <a class="btn" href="{{ url('/projetos') }}">Abrir o catálogo</a>
+    <a class="btn ghost" href="{{ url('/sobre') }}">Quem escreve</a>
+  </p>
+</section>
+{% endblock %}

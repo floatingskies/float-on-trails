@@ -1,0 +1,29 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+<article class="post">
+  <p class="back"><a href="{{ url('/posts') }}">← todos os posts</a></p>
+  <header class="post-head">
+    <p class="eyebrow">
+      <time datetime="{{ item.date }}">{{ item.date }}</time>
+      {% if item.leitura %}<span class="dot">·</span>{{ item.leitura }} min{% endif %}
+    </p>
+    <h1>{{ item.title }}</h1>
+    {% if item.summary %}<p class="lead">{{ item.summary }}</p>{% endif %}
+    {% if item.tags %}
+    <p class="tags">
+      {% for tag in item.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+    </p>
+    {% endif %}
+  </header>
+
+  <div class="prose">
+    {{ content_html | safe }}
+  </div>
+
+  <footer class="post-foot">
+    <p>Escrito por Ariel "Azzy" Closs Novais. Se quiser continuar a conversa,
+      <a href="https://github.com/floatingskies">me encontra no GitHub</a>.</p>
+  </footer>
+</article>
+{% endblock %}

@@ -1,0 +1,11 @@
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="{{ url('/') }}"><span class="brand-mark" aria-hidden="true">▍</span>Float on Trails</a>
+    <nav class="nav" aria-label="Principal">
+      {% for entry in nav %}
+      <a href="{{ url(entry.path) }}"{% if entry.active %} class="active" aria-current="page"{% endif %}>{{ entry.title }}</a>
+      {% endfor %}
+      <a href="https://github.com/floatingskies" rel="me">GitHub</a>
+    </nav>
+  </div>
+</header>

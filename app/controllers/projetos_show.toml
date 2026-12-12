@@ -1,0 +1,2 @@
+template = "pages/projetos_show.html"
+collection = "projetos"

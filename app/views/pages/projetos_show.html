@@ -1,0 +1,25 @@
+{% extends "layouts/application.html" %}
+
+{% block content %}
+<article class="project">
+  <p class="back"><a href="{{ url('/projetos') }}">← catálogo de projetos</a></p>
+
+  <header class="post-head">
+    <p class="eyebrow">{{ item.categoria }}</p>
+    <h1>{{ item.title }}</h1>
+    {% if item.summary %}<p class="lead">{{ item.summary }}</p>{% endif %}
+  </header>
+
+  <dl class="facts">
+    {% if item.stack %}<div class="fact"><dt>Stack</dt><dd>{{ item.stack }}</dd></div>{% endif %}
+    {% if item.status %}<div class="fact"><dt>Status</dt><dd>{{ item.status }}</dd></div>{% endif %}
+    {% if item.ano %}<div class="fact"><dt>Ano</dt><dd>{{ item.ano }}</dd></div>{% endif %}
+    {% if item.repo %}<div class="fact"><dt>Código</dt><dd><a href="{{ item.repo }}">{{ item.repo }}</a></dd></div>{% endif %}
+    {% if item.link %}<div class="fact"><dt>No ar</dt><dd><a href="{{ item.link }}">{{ item.link }}</a></dd></div>{% endif %}
+  </dl>
+
+  <div class="prose">
+    {{ content_html | safe }}
+  </div>
+</article>
+{% endblock %}

@@ -1,0 +1,6 @@
+# Posts: textos longos, ordenados do mais novo para o mais antigo.
+source = "content/posts"
+route = "/posts/:slug"
+sort_by = "date"
+order = "desc"
+title = "Posts"
