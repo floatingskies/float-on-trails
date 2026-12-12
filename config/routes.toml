@@ -2,7 +2,10 @@
 base_url = "/"
 title = "Float on Trails"
 description = "Blog pessoal de Ariel \"Azzy\" Closs Novais (FloatingSkies): projetos, Linux, jogos e ferramentas leves."
-lang = "pt-BR"
+lang = "pt"
+languages = ["pt", "en", "es", "ja", "zh", "de"]
+default_language = "pt"
+content_language = "pt"
 
 [[routes]]
 path = "/"

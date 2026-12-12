@@ -7,6 +7,10 @@
   <p class="lead">"Old, but not obsolete."</p>
 </header>
 
+{% if not translated %}
+<p class="notice">{{ t('notice.content') }}</p>
+{% endif %}
+
 <div class="prose">
   <p>
     Eu sou <strong>Ariel "Azzy" Closs Novais</strong> — <em>FloatingSkies</em> na internet.

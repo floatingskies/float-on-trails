@@ -2,11 +2,11 @@
 
 {% block content %}
 <article class="post">
-  <p class="back"><a href="{{ url('/posts') }}">← todos os posts</a></p>
+  <p class="back"><a href="{{ url('/posts') }}">{{ t('posts.back') }}</a></p>
   <header class="post-head">
     <p class="eyebrow">
       <time datetime="{{ item.date }}">{{ item.date }}</time>
-      {% if item.leitura %}<span class="dot">·</span>{{ item.leitura }} min{% endif %}
+      {% if item.leitura %}<span class="dot">·</span>{{ item.leitura }} {{ t('posts.reading') }}{% endif %}
     </p>
     <h1>{{ item.title }}</h1>
     {% if item.summary %}<p class="lead">{{ item.summary }}</p>{% endif %}
@@ -17,13 +17,17 @@
     {% endif %}
   </header>
 
+  {% if not translated %}
+  <p class="notice">{{ t('notice.content') }}</p>
+  {% endif %}
+
   <div class="prose">
     {{ content_html | safe }}
   </div>
 
   <footer class="post-foot">
-    <p>Escrito por Ariel "Azzy" Closs Novais. Se quiser continuar a conversa,
-      <a href="https://github.com/floatingskies">me encontra no GitHub</a>.</p>
+    <p>{{ t('posts.by') }}
+      <a href="https://github.com/floatingskies">{{ t('posts.continue') }}</a></p>
   </footer>
 </article>
 {% endblock %}

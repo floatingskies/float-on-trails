@@ -614,3 +614,38 @@ h3 {
     gap: 0.1rem;
   }
 }
+
+/* Language switcher */
+.lang-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  margin-left: auto;
+}
+.lang-switch a {
+  font-size: .68rem;
+  padding: .15rem .4rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  text-decoration: none;
+  opacity: .6;
+}
+.lang-switch a:hover { opacity: 1; }
+.lang-switch a.active {
+  opacity: 1;
+  background: currentColor;
+}
+.lang-switch a.active {
+  color: var(--paper, #f4efe3);
+}
+.notice {
+  border: 1px solid currentColor;
+  border-left: 3px solid currentColor;
+  padding: .6rem .8rem;
+  font-size: .85rem;
+  margin: 0 0 1.5rem;
+  opacity: .9;
+}
+@media (max-width: 760px) {
+  .lang-switch { margin-left: 0; }
+}

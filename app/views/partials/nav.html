@@ -1,11 +1,17 @@
 <header class="topbar">
   <div class="wrap topbar-inner">
     <a class="brand" href="{{ url('/') }}"><span class="brand-mark" aria-hidden="true">▍</span>Float on Trails</a>
-    <nav class="nav" aria-label="Principal">
-      {% for entry in nav %}
-      <a href="{{ url(entry.path) }}"{% if entry.active %} class="active" aria-current="page"{% endif %}>{{ entry.title }}</a>
-      {% endfor %}
-      <a href="https://github.com/floatingskies" rel="me">GitHub</a>
+    <nav class="nav" aria-label="{{ t('nav.label') }}">
+      <a href="{{ url('/') }}"{% if page.path_plain == '/' %} class="active" aria-current="page"{% endif %}>{{ t('nav.home') }}</a>
+      <a href="{{ url('/posts') }}"{% if page.path_plain == '/posts' %} class="active" aria-current="page"{% endif %}>{{ t('nav.posts') }}</a>
+      <a href="{{ url('/projetos') }}"{% if page.path_plain == '/projetos' %} class="active" aria-current="page"{% endif %}>{{ t('nav.projects') }}</a>
+      <a href="{{ url('/sobre') }}"{% if page.path_plain == '/sobre' %} class="active" aria-current="page"{% endif %}>{{ t('nav.about') }}</a>
+      <a href="https://github.com/floatingskies" rel="me">{{ t('nav.github') }}</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="{{ t('nav.lang') }}">
+      {% for language in languages %}
+      <a href="{{ url(language.url) }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.active %} class="active" aria-current="true"{% endif %}>{{ language.label }}</a>
+      {% endfor %}
+    </div>
   </div>
 </header>

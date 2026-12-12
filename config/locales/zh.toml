@@ -1,0 +1,52 @@
+[nav]
+lang = "语言"
+home = "首页"
+posts = "文章"
+projects = "项目"
+about = "关于"
+github = "GitHub"
+label = "主导航"
+
+[footer]
+note = "用 Python on Trails 构建。没有账号，没有广告，没有跟踪器。"
+
+[home]
+title = "你好，我是 Azzy。"
+lead = "界面设计师、前游戏开发者、周末系统管理员，一个会花太多时间挑壁纸的人。我写关于轻量软件、Linux 和我做的东西——通常没有账号，没有云，也不着急。"
+read_posts = "阅读文章"
+view_projects = "查看项目"
+recent = "最近的文章"
+all_posts = "所有文章 →"
+build_title = "我构建的东西"
+build_text = "能在任何机器上运行的浏览器游戏、手写的 Linux 主题和配置、理科学习工具，以及一个拦截骚扰电话的 Android 应用。目录里既有 Omarchy 主题，也有 Pokémon FireRed 的模组。"
+open_catalog = "打开目录"
+about_author = "作者"
+
+[posts]
+eyebrow = "[ 归档 ]"
+lead = "关于软件、Linux、游戏，以及我在构建中学到的东西的长文。"
+reading = "分钟阅读"
+empty = "还没有文章。"
+back = "← 所有文章"
+by = "作者：Ariel Azzy Closs Novais。"
+continue = "在 GitHub 上继续交流。"
+
+[projects]
+eyebrow = "[ 目录 ]"
+lead = "我公开的所有代码：游戏、Linux 主题、学习工具、应用和实验。打开卡片查看详情。"
+foot = "完整代码在这里"
+back = "← 项目目录"
+stack = "技术栈"
+status = "状态"
+year = "年份"
+code = "代码"
+live = "在线"
+
+[notfound]
+title = "这条小径不存在。"
+lead = "地址有误，或者页面在上次访问后移动了。"
+home = "回到首页"
+projects = "查看项目"
+
+[notice]
+content = "此页面为葡萄牙语。界面已翻译。"

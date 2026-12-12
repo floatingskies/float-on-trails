@@ -3,11 +3,11 @@
 {% block content %}
 <section class="hero">
   <p class="eyebrow">[ 404 ]</p>
-  <h1>Essa trilha não existe.</h1>
-  <p class="lead">O endereço está errado, ou a página mudou de lugar desde a última visita.</p>
+  <h1>{{ t('notfound.title') }}</h1>
+  <p class="lead">{{ t('notfound.lead') }}</p>
   <p class="hero-links">
-    <a class="btn" href="{{ url('/') }}">Voltar ao início</a>
-    <a class="btn ghost" href="{{ url('/projetos') }}">Ver os projetos</a>
+    <a class="btn" href="{{ url('/') }}">{{ t('notfound.home') }}</a>
+    <a class="btn ghost" href="{{ url('/projetos') }}">{{ t('notfound.projects') }}</a>
   </p>
 </section>
 {% endblock %}

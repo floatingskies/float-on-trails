@@ -2,13 +2,14 @@
 
 {% block content %}
 <header class="page-head">
-  <p class="eyebrow">[ catálogo ]</p>
-  <h1>{{ page.title }}</h1>
-  <p class="lead">
-    Tudo que eu publiquei como código aberto: jogos, temas de Linux, ferramentas de
-    estudo, aplicativos e experimentos. Clique em um cartão para ver os detalhes.
-  </p>
+  <p class="eyebrow">{{ t('projects.eyebrow') }}</p>
+  <h1>{{ t('nav.projects') }}</h1>
+  <p class="lead">{{ t('projects.lead') }}</p>
 </header>
+
+{% if not translated %}
+<p class="notice">{{ t('notice.content') }}</p>
+{% endif %}
 
 <div class="cards">
   {% for projeto in items %}
@@ -22,7 +23,7 @@
 </div>
 
 <p class="catalog-foot">
-  O código completo fica em
+  {{ t('projects.foot') }}
   <a href="https://github.com/floatingskies">github.com/floatingskies</a>.
 </p>
 {% endblock %}

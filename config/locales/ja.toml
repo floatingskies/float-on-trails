@@ -1,0 +1,52 @@
+[nav]
+lang = "言語"
+home = "ホーム"
+posts = "投稿"
+projects = "プロジェクト"
+about = "このブログ"
+github = "GitHub"
+label = "メイン"
+
+[footer]
+note = "Python on Trails 製。アカウントなし、広告なし、トラッカーなし。"
+
+[home]
+title = "こんにちは、Azzy です。"
+lead = "インターフェースデザイナー、元ゲーム開発者、週末のシステム管理者。壁紙を選ぶのに時間をかけすぎる人。軽いソフトウェア、Linux、そして自分が作るものについて書きます。ほとんどはアカウントなし、クラウドなし、急がずに。"
+read_posts = "投稿を読む"
+view_projects = "プロジェクトを見る"
+recent = "最近の記事"
+all_posts = "すべての投稿 →"
+build_title = "作っているもの"
+build_text = "どのマシンでも動くブラウザゲーム、手作りの Linux テーマと設定、理系の学習ツール、迷惑電話をブロックする Android アプリ。カタログには Omarchy のテーマから Pokémon FireRed の MOD まであります。"
+open_catalog = "カタログを開く"
+about_author = "書いている人"
+
+[posts]
+eyebrow = "[ アーカイブ ]"
+lead = "ソフトウェア、Linux、ゲーム、そして作りながら学んだことについての長い文章。"
+reading = "分で読めます"
+empty = "まだ投稿はありません。"
+back = "← すべての投稿"
+by = "Ariel Azzy Closs Novais による記事。"
+continue = "続きは GitHub で。"
+
+[projects]
+eyebrow = "[ カタログ ]"
+lead = "公開したものすべて：ゲーム、Linux テーマ、学習ツール、アプリ、実験。カードを開くと詳細が見られます。"
+foot = "コードはすべてこちらにあります"
+back = "← プロジェクト一覧"
+stack = "技術"
+status = "状態"
+year = "年"
+code = "コード"
+live = "公開中"
+
+[notfound]
+title = "この道は存在しません。"
+lead = "アドレスが違うか、前回の訪問後にページが移動しました。"
+home = "最初に戻る"
+projects = "プロジェクトを見る"
+
+[notice]
+content = "このページはポルトガル語です。インターフェースは翻訳されています。"

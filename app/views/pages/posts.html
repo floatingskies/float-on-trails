@@ -2,17 +2,21 @@
 
 {% block content %}
 <header class="page-head">
-  <p class="eyebrow">[ arquivo ]</p>
-  <h1>{{ page.title }}</h1>
-  <p class="lead">Textos longos sobre software, Linux, jogos e o que eu aprendo construindo.</p>
+  <p class="eyebrow">{{ t('posts.eyebrow') }}</p>
+  <h1>{{ t('nav.posts') }}</h1>
+  <p class="lead">{{ t('posts.lead') }}</p>
 </header>
+
+{% if not translated %}
+<p class="notice">{{ t('notice.content') }}</p>
+{% endif %}
 
 <ul class="post-list">
   {% for post in items %}
   <li class="post-item">
     <p class="post-meta">
       <time datetime="{{ post.date }}">{{ post.date }}</time>
-      {% if post.leitura %}<span class="dot">·</span>{{ post.leitura }} min de leitura{% endif %}
+      {% if post.leitura %}<span class="dot">·</span>{{ post.leitura }} {{ t('posts.reading') }}{% endif %}
     </p>
     <h2 class="post-title"><a href="{{ url(post.url) }}">{{ post.title }}</a></h2>
     <p class="post-summary">{{ post.summary }}</p>
@@ -23,7 +27,7 @@
     {% endif %}
   </li>
   {% else %}
-  <li>Nenhum post ainda.</li>
+  <li>{{ t('posts.empty') }}</li>
   {% endfor %}
 </ul>
 {% endblock %}

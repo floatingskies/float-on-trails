@@ -1,0 +1,52 @@
+[nav]
+lang = "Language"
+home = "Home"
+posts = "Posts"
+projects = "Projects"
+about = "About"
+github = "GitHub"
+label = "Main"
+
+[footer]
+note = "Built with Python on Trails. No accounts, no ads, no trackers."
+
+[home]
+title = "Hi, I'm Azzy."
+lead = "Interface designer, former game developer, weekend sysadmin, and a person who spends too long choosing a wallpaper. I write about lightweight software, Linux and the things I build — almost always without an account, without a cloud and without hurry."
+read_posts = "Read the posts"
+view_projects = "See the projects"
+recent = "Recent writing"
+all_posts = "all posts →"
+build_title = "What I build"
+build_text = "Browser games that run on any machine, hand-made Linux themes and configurations, study tools for exact sciences, and an Android app that blocks unwanted calls. The catalogue goes from Omarchy themes to a Pokémon FireRed mod."
+open_catalog = "Open the catalogue"
+about_author = "Who writes"
+
+[posts]
+eyebrow = "[ archive ]"
+lead = "Long texts about software, Linux, games and what I learn while building."
+reading = "min read"
+empty = "No posts yet."
+back = "← all posts"
+by = "Written by Ariel Azzy Closs Novais."
+continue = "Find me on GitHub to continue the conversation."
+
+[projects]
+eyebrow = "[ catalogue ]"
+lead = "Everything I published as open code: games, Linux themes, study tools, apps and experiments. Open a card for the details."
+foot = "The full code lives at"
+back = "← project catalogue"
+stack = "Stack"
+status = "Status"
+year = "Year"
+code = "Code"
+live = "Live"
+
+[notfound]
+title = "This trail does not exist."
+lead = "The address is wrong, or the page moved since your last visit."
+home = "Back to the start"
+projects = "See the projects"
+
+[notice]
+content = "This page is in Portuguese. The interface is translated."

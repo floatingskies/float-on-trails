@@ -1,0 +1,52 @@
+[nav]
+lang = "Sprache"
+home = "Start"
+posts = "Beiträge"
+projects = "Projekte"
+about = "Über"
+github = "GitHub"
+label = "Hauptmenü"
+
+[footer]
+note = "Gebaut mit Python on Trails. Keine Konten, keine Werbung, keine Tracker."
+
+[home]
+title = "Hallo, ich bin Azzy."
+lead = "Interface-Designer, früherer Spieleentwickler, Wochenend-Sysadmin und jemand, der zu lange ein Hintergrundbild auswählt. Ich schreibe über leichte Software, Linux und das, was ich baue — fast immer ohne Konto, ohne Cloud und ohne Eile."
+read_posts = "Beiträge lesen"
+view_projects = "Projekte ansehen"
+recent = "Neueste Beiträge"
+all_posts = "alle Beiträge →"
+build_title = "Was ich baue"
+build_text = "Browserspiele, die auf jeder Maschine laufen, handgemachte Linux-Themes und -Konfigurationen, Lerntools für exakte Wissenschaften und eine Android-App, die unerwünschte Anrufe blockiert. Der Katalog reicht von Omarchy-Themes bis zu einem Pokémon-FireRed-Mod."
+open_catalog = "Katalog öffnen"
+about_author = "Wer schreibt"
+
+[posts]
+eyebrow = "[ Archiv ]"
+lead = "Lange Texte über Software, Linux, Spiele und was ich beim Bauen lerne."
+reading = "Min. Lesezeit"
+empty = "Noch keine Beiträge."
+back = "← alle Beiträge"
+by = "Geschrieben von Ariel Azzy Closs Novais."
+continue = "Auf GitHub geht das Gespräch weiter."
+
+[projects]
+eyebrow = "[ Katalog ]"
+lead = "Alles, was ich als offenen Code veröffentlicht habe: Spiele, Linux-Themes, Lerntools, Apps und Experimente. Öffne eine Karte für die Details."
+foot = "Der vollständige Code liegt auf"
+back = "← Projektkatalog"
+stack = "Stack"
+status = "Status"
+year = "Jahr"
+code = "Code"
+live = "Live"
+
+[notfound]
+title = "Diesen Pfad gibt es nicht."
+lead = "Die Adresse ist falsch, oder die Seite ist seit dem letzten Besuch umgezogen."
+home = "Zurück zum Start"
+projects = "Projekte ansehen"
+
+[notice]
+content = "Diese Seite ist auf Portugiesisch. Die Oberfläche ist übersetzt."
