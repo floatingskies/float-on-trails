@@ -73,9 +73,11 @@ Lista honesta do que eu não fiz:
 - Não arrumei o script de backup que quebrou em outubro.
 - Não respondi todos os issues do Float Suite. Vou responder.
 
-Eu estou terminando o ensino médio em EAD, o que me dá tempo para ler issue e
-testar build de madrugada. Também me dá a consciência de que esse tempo é
-temporário. Por isso eu documento: o próximo eu, sem tempo, vai precisar.
+Eu estou cursando o ensino médio integrado com T.I. no IFRO, presencial, e já
+estou me formando: passei direto. Depois quero continuar em ADS, Análise e
+Desenvolvimento de Sistemas. A rotina de aula presencial encurta meu tempo para
+ler issue e testar build de madrugada, e eu sei que esse tempo é temporário. Por
+isso eu documento: o próximo eu, sem tempo, vai precisar.
 
 ## O fio que liga tudo
 
