@@ -4,6 +4,7 @@ date: "2026-12-12"
 leitura: 7
 tags: [python, rust, sites estáticos, design de software]
 summary: "Escrevi o mesmo framework duas vezes, em Python e em Rust. O que mudou foi a linguagem. O que ficou igual foi a ideia de que site não precisa de configuração para existir."
+logos: ["/assets/python-on-trails.png", "/assets/rust-on-rush.png"]
 ---
 
 Todo projeto pessoal começa com uma irritação. A minha era ver gente

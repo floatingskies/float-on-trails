@@ -10,6 +10,12 @@
     {% if item.summary %}<p class="lead">{{ item.summary }}</p>{% endif %}
   </header>
 
+  {% if item.logos %}
+  <p class="logos">
+    {% for logo in item.logos %}<img src="{{ url(logo) }}" alt="{{ item.title }}" width="96" height="96" loading="lazy">{% endfor %}
+  </p>
+  {% endif %}
+
   {% if not translated %}
   <p class="notice">{{ t('notice.content') }}</p>
   {% endif %}

@@ -399,6 +399,23 @@ h3 {
   border-radius: var(--radius);
 }
 
+/* Project logos on post and project pages */
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0 0 1.5rem;
+}
+
+.logos img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper, #fff);
+}
+
 .prose pre {
   background: var(--dark);
   color: #e8eadf;
