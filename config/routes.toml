@@ -3,6 +3,8 @@ base_url = "/"
 title = "Float on Trails"
 description = "Blog pessoal de Ariel \"Azzy\" Closs Novais (FloatingSkies): projetos, Linux, jogos e ferramentas leves."
 lang = "pt"
+# Absolute address of the published site. `build` writes sitemap.xml and robots.txt.
+url = "https://floatingskies.github.io/float-on-trails"
 languages = ["pt", "en", "es", "ja", "zh", "de"]
 default_language = "pt"
 content_language = "pt"
