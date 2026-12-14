@@ -3,81 +3,42 @@
 {% block content %}
 <header class="page-head">
   <p class="eyebrow">[ whoami ]</p>
-  <h1>Sobre mim</h1>
+  <h1>{{ t('about.title') }}</h1>
   <p class="lead">"Old, but not obsolete."</p>
 </header>
 
-{% if not translated %}
-<p class="notice">{{ t('notice.content') }}</p>
-{% endif %}
 
 <div class="prose">
-  <p>
-    Eu sou <strong>Ariel "Azzy" Closs Novais</strong> — <em>FloatingSkies</em> na internet.
-    Sou designer de UX/UI, ex-desenvolvedor de jogos, técnico e <em>sysadmin</em> de
-    aluguel, e no momento me apresento como um hobbyist que constrói pelo gosto de
-    construir. Moro no Brasil e trabalho como freelancer.
-  </p>
-  <p>
-    Fiz o curso de Informática no Instituto Federal (2024–2026). A parte formal me deu
-    base; a parte informal — desmontar sistema, trocar tema, quebrar o boot e consertar
-    de novo — me ensinou o resto. Meu foco é software legado e leve: fazer coisas que
-    rodam bem em máquinas que o mercado já esqueceu.
-  </p>
+  <p>{{ t('about.p1') }}</p>
+  <p>{{ t('about.p2') }}</p>
 
-  <h2>O que eu faço</h2>
-  <p>
-    Passo boa parte do tempo em três frentes: <strong>design de interface</strong>
-    (sistemas, wireframes, estética minimalista e retrô), <strong>desenvolvimento web
-    leve</strong> (front-end acessível, lógica de jogo, sites sem dependências
-    desnecessárias) e <strong>Linux</strong> (otimização de máquina antiga, padrões
-    abertos, emulação, temas para GTK, Cinnamon, Plasma e Omarchy).
-  </p>
-  <p>
-    Gosto de projeto que cabe na cabeça de uma pessoa. Um binário, um script, uma pasta
-    de arquivos. Sem conta para criar, sem nuvem para depender, sem painel para
-    administrar. É por isso que este blog é estático: HTML, CSS e um gerador de 1.500
-    linhas.
-  </p>
+  <h2>{{ t('about.doing_title') }}</h2>
+  <p>{{ t('about.p3') }}</p>
+  <p>{{ t('about.p4') }}</p>
 
-  <h2>Como eu trabalho</h2>
+  <h2>{{ t('about.work_title') }}</h2>
   <ol class="principles">
-    <li><strong>Acessibilidade.</strong> Bom design funciona para todos, em qualquer tela e em qualquer configuração.</li>
-    <li><strong>Performance.</strong> Respeite o hardware. Leve e rápido. <em>Old, but not obsolete.</em></li>
-    <li><strong>Ofício.</strong> Forma encontra função. Estética limpa com UX intuitiva.</li>
-    <li><strong>Ritmo.</strong> Zero pressão. Eu crio pelo prazer de mexer.</li>
+    <li><strong>{{ t('about.pr1_label') }}</strong> {{ t('about.pr1') }}</li>
+    <li><strong>{{ t('about.pr2_label') }}</strong> {{ t('about.pr2') }}</li>
+    <li><strong>{{ t('about.pr3_label') }}</strong> {{ t('about.pr3') }}</li>
+    <li><strong>{{ t('about.pr4_label') }}</strong> {{ t('about.pr4') }}</li>
   </ol>
 
-  <h2>Sobre o nome</h2>
-  <p>
-    <em>FloatingSkies</em> é o apelido que uso desde os tempos de fórum e mod de jogo.
-    Azzy veio depois, mais curto e mais fácil de digitar. <em>Float on Trails</em> é o
-    blog: "Float" do apelido, "Trails" do framework em Python que eu escrevi para
-    gerar este site. A ideia de trilha também serve: é um registro de caminho, não um
-    manual pronto.
-  </p>
-  <p>
-    Sou furry — estritamente pela arte e pelo clima, sem terno e sem jargão. Isso
-    aparece nos jogos, nos wallpapers e no jeito de escrever. Se não for a sua praia,
-    tudo bem: o código continua aberto.
+  <h2>{{ t('about.name_title') }}</h2>
+  <p>{{ t('about.p5') }}</p>
+  <p>{{ t('about.p6') }}</p>
+
+  <h2>{{ t('about.here_title') }}</h2>
+  <p>{{ t('about.p7') }}</p>
+  <p class="inline-links">
+    {{ link_to(t('nav.projects'), '/projetos') }} &middot; {{ link_to(t('nav.posts'), '/posts') }}
   </p>
 
-  <h2>O que tem aqui</h2>
-  <p>
-    Em <a href="{{ url('/projetos') }}">Projetos</a> está o catálogo do que eu
-    publiquei: jogos de navegador, temas, configs de NixOS, ferramentas de estudo e um
-    app Android de bloqueio de chamadas. Em
-    <a href="{{ url('/posts') }}">Posts</a> eu escrevo com mais calma sobre as
-    decisões por trás disso.
-  </p>
-
-  <h2>Contato</h2>
-  <p>
-    Sem formulário, sem newsletter, sem rastreador. Os canais são:
-  </p>
+  <h2>{{ t('about.contact_title') }}</h2>
+  <p>{{ t('about.p8') }}</p>
   <ul>
-    <li>GitHub: <a href="https://github.com/floatingskies">github.com/floatingskies</a></li>
-    <li>Portfólio: <a href="https://floatingskies.github.io/portfolio/">floatingskies.github.io/portfolio</a></li>
+    <li>{{ t('about.contact_github') }} <a href="https://github.com/floatingskies">github.com/floatingskies</a></li>
+    <li>{{ t('about.contact_portfolio') }} <a href="https://floatingskies.github.io/portfolio/">floatingskies.github.io/portfolio</a></li>
   </ul>
 </div>
 {% endblock %}
