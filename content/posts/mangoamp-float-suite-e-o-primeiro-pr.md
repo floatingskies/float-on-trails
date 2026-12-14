@@ -13,7 +13,7 @@ pessoa em um projeto meu.
 
 ## O PR que não era meu
 
-O [narayanls](https://github.com/narayanls) abriu o
+A [narayanls](https://github.com/narayanls) abriu o
 [PR #1](https://github.com/floatingskies/mangoamp/pull/1) no Mangoamp. Não era
 um ajuste de vírgula. Era um sistema de temas completo.
 
@@ -121,7 +121,7 @@ juntei ainda, e não vou fingir que sim.
 
 ## O que eu levo disso
 
-Um projeto pequeno se prova quando outra pessoa consegue mexer nele. O PR do
+Um projeto pequeno se prova quando outra pessoa consegue mexer nele. O PR da
 narayanls foi o teste mais honesto que o Mangoamp teve até hoje.
 
 Se você usa algum desses programas e sente falta de algo, abra um issue. Diga
