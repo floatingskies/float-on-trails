@@ -48,6 +48,20 @@ lead = "アドレスが違うか、前回の訪問後にページが移動しま
 home = "最初に戻る"
 projects = "プロジェクトを見る"
 
+[themes]
+eyebrow = "4つのテーマ"
+title = "4つのテーマ、4つのシステム"
+lead = "OS X Leopard、OS X Yosemite、Unity 7、Windows Vista。Linux Mint 27 の Cinnamon 6.8 向けに作った4つのテーマで、GTK 3、GTK 4（ライトとダーク）、libadwaita に対応しています。タブを押すと、それぞれの例が見られます。"
+tabs_label = "テーマを選ぶ"
+demo_line = "Cinnamon でテーマを適用したパネル、ウィンドウ、ボタン。"
+ok = "OK"
+cancel = "キャンセル"
+leopard_desc = "クラシックな Aqua。細いストライプ、青いジェルボタン、グミのボタン、ガラスのウィンドウ。"
+yosemite_desc = "フラットで軽やか。半透明のバー、#2975E9 の青、やわらかい角。"
+unity_desc = "暗いパネル、左のランチャー、Ubuntu のオレンジ。"
+vista_desc = "Aero ガラス。石油色の縁、光るタイトルバー、ジェルのボタン。"
+repo_label = "4つのテーマのコードはこちら"
+
 [notice]
 content = "このページはポルトガル語です。インターフェースは翻訳されています。"
 

@@ -36,6 +36,11 @@ path = "/projetos/:slug"
 controller = "projetos_show"
 
 [[routes]]
+path = "/temas"
+controller = "temas"
+title = "Temas"
+
+[[routes]]
 path = "/sobre"
 controller = "sobre"
 title = "Sobre"
