@@ -1,90 +1,65 @@
 ---
 title: "Paketieren ist die Arbeit, die niemand sieht"
 date: "2026-11-30"
-leitura: 6
-tags: [linux, debian, paketierung, verteilung]
-summary: "Arcana Linux, Floatfin und Dotfiles: der Teil des Projekts, der nie im Screenshot erscheint, aber entscheidet, ob es auf dem Rechner eines anderen landet."
+leitura: 5
+tags: [linux, fedora, paketierung, distribution]
+summary: "Floatblue, Dotfiles und atomare Images: der Teil eines Projekts, der nie im Screenshot auftaucht, aber entscheidet, ob es auf dem Rechner eines anderen installiert."
 ---
 
-Es gibt einen Schritt in jedem Softwareprojekt, über den niemand spricht: es
-installierbar machen. Er trennt "schau, was ich gebaut habe" von "schau, was du
-benutzen kannst".
+Einen Schritt in Software erwähnt fast niemand: dafür sorgen, dass sie sich
+installieren lässt. Dieser Schritt trennt "schau, was ich gemacht habe" von
+"schau, was du benutzen kannst". Ich habe den Großteil des Jahres darin
+verbracht.
 
-Ich verbrachte einen großen Teil des Jahres damit.
+## Float Labs und Floatblue
 
-## Arcana Linux
+[Float Labs](https://github.com/float-labs-devel) ist das Labor, in dem diese
+Arbeit lebt. Das Projekt im Einsatz ist **Floatblue**: ein Fedora-Atomic-Image,
+gebaut mit BlueBuild, mit GNOME auf Bluefin DX, den GTK4-Apps des Labors und
+`yogurt`, der Kommandozeile des Systems. Kifloat (KDE Plasma) und CoreFloat
+(Server) sind geplant.
 
-Arcana ist ein Desktop für alte 64-Bit-PCs: Debian sid mit PikaOS-Paketen, für
-`x86-64-v2` neu gebaut.
+Atomare Images ändern die Logik. Du reparierst das System nicht an Ort und
+Stelle, du baust ein anderes Image. Für einen fremden Rechner ist das
+großartig: Geht ein Update schief, gehst du einfach zurück. Für die Entwicklung
+ist es härter: Der Test endet nicht beim Build, er endet auf dem echten Rechner.
+Ich habe den Deal akzeptiert.
 
-Dieses Detail ist das ganze Projekt. PikaOS kompiliert für `x86-64-v3`, was AVX2,
-FMA und BMI verlangt. Ein Intel Sandy Bridge hat das nicht. Das Programm startet
-und stirbt mit `SIGILL`, dem verwirrendsten Fehler für jemanden, der nur einen
-Browser öffnen wollte.
+Das Labor hat keine Firma, keine Sponsoren und keine Werbung. Es ist ein
+Maintainer und ein Hardware-Bericht von dem, der auftaucht. Die Seite ist
+[float-labs-devel.github.io](https://float-labs-devel.github.io/).
 
-Also baut Arcana jedes Paket für v2 neu, prüft die CPU vor der Installation und
-stoppt, bevor es die Platte berührt. Es nutzt Calamares, GRUB auf UEFI und BIOS,
-und hat eine eigene Identität: Name, Logo, Farbe, Hintergrundbild. Das
-PikaOS-Paket bleibt da, mit seiner Lizenz.
+## Dotfiles und Nix
 
-Nach dem ersten Login aktualisiert `arcana-welcome`, installiert Software,
-richtet Flathub ein und zeigt Hilfe. Einmal. Das war es.
+Ich halte auch Desktop-Konfiguration in Nix: `kde-nix`, `swayhome-nix` und
+[omadeb-dotfiles](https://github.com/floatingskies/omadeb-dotfiles), das einen
+Tokyo-Night-Desktop auf Debian GNOME ohne `sudo` einrichtet, für einen Rechner,
+der nicht meiner ist.
 
-Und vor jedem Push:
-
-```bash
-v2/ci/preflight.sh
-```
-
-Das Skript prüft Marke, Rezept, Hintergrundbild und einiges, das ich vergesse. Ein
-Prüfskript ist keine Bürokratie. Es ist Gedächtnis.
-
-## Floatfin
-
-Floatfin ist das andere Ende: ein atomares Fedora-Image, Budgie- und
-MacBook-Edition, Fuchswappen und eine CLI namens `float`. Die Idee ist die gleiche
-wie bei Arcana mit anderer Basis: ein System, das beim Update nicht bricht, mit
-einer Identität, die nicht nur ein getauschtes Theme ist.
-
-Ein atomares Image ändert die Logik. Du reparierst das System nicht vor Ort,
-sondern baust ein anderes Image. Das ist gut für den Rechner eines anderen und
-nervig für den, der entwickelt. Ich habe den Handel angenommen.
-
-## Dotfiles und NixOS
-
-Ich halte Desktop-Konfiguration auch in Nix: `kde-nix`, `swayhome-nix` und
-`omadeb-dotfiles`, das einen Tokyo-Night-Desktop auf Debian GNOME ohne `sudo`
-installiert.
-
-Nix löst Reproduzierbarkeit und kassiert mit einer Lernkurve. Die Konfiguration
-von Null zu schreiben ist leicht. Zu erklären, warum sie funktioniert, ist die
+Nix löst Reproduzierbarkeit und kostet eine Lernkurve. Die Konfiguration von
+vorn zu schreiben ist leicht; zu erklären, warum sie funktioniert, ist die
 Arbeit.
 
 ## Was Paketieren lehrt
 
-- **Nutzer lesen keine Logs.** Wenn die Installation scheitert, muss die Meldung
-  sagen, was zu tun ist, nicht wo die Zeile liegt.
-- **Eine Abhängigkeit ist ein Vertrag.** Eine Bibliothek zu aktualisieren kann den
-  Rechner von jemandem brechen, den du nie triffst.
-- **Testen auf alter Hardware ist Pflicht.** Ein Emulator gibt kein echtes
-  `SIGILL`.
+- **Nutzer lesen kein Log.** Scheitert die Installation, muss die Meldung sagen,
+  was zu tun ist, nicht wo die Zeile steht.
+- **Eine Abhängigkeit ist ein Vertrag.** Ein Bibliotheks-Update kann den Rechner
+  von jemandem brechen, den du nie triffst.
+- **Alte Hardware ist Pflicht.** Ein Emulator gibt nicht den echten Fehler; ein
+  Rechner mit 3 bis 4 GB schon.
 - **Dokumentation gehört zum Paket.** Ohne Installationsseite existiert das
-  Projekt für den, der jetzt kommt, nicht.
+  Projekt nicht für den, der jetzt kommt.
 
-Über glibc, ABI und CPU lernte ich mehr aus Build-Logs als in jeder Stunde. Es ist
-nicht schön. Es ist nützlich.
+Über Kernel, Treiber und atomare Updates habe ich mehr aus Build-Logs gelernt
+als in jeder Vorlesung. Es ist nicht schön. Es ist nützlich.
 
 ## Eine Meinung
 
-Eine Distribution ist kein Hintergrundbild mit Namen. Sie ist eine Entscheidung
-darüber, was bricht, für wen, und mit welcher Fehlermeldung. Wer nur das Theme
-tauscht und es Distribution nennt, macht ein Theme — was auch gilt, aber eine
+Eine Distro ist kein Hintergrundbild mit Namen. Sie ist eine Entscheidung
+darüber, was kaputtgeht, für wen und mit welcher Fehlermeldung. Wer nur das
+Theme wechselt und es Distro nennt, macht ein Theme — was auch gilt, aber eine
 andere Arbeit ist.
 
-Die unsichtbare Arbeit will ich weiter machen. Wenn sie gut ist, merkt sie
-niemand. Genau das ist der Punkt.
-
-Repositories:
-[Arcana](https://github.com/floatingskies/arcana-linux),
-[Floatfin](https://github.com/floatingskies/floatfin),
-[omadeb-dotfiles](https://github.com/floatingskies/omadeb-dotfiles).
+Die unsichtbare Arbeit ist das, was ich weiter machen will. Wenn sie gut gemacht
+ist, merkt sie niemand. Genau das ist der Punkt.

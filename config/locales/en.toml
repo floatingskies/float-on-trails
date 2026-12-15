@@ -48,20 +48,6 @@ lead = "The address is wrong, or the page moved since your last visit."
 home = "Back to the start"
 projects = "See the projects"
 
-[themes]
-eyebrow = "four themes"
-title = "Four themes, four systems"
-lead = "OS X Leopard, OS X Yosemite, Unity 7 and Windows Vista: four themes for Cinnamon 6.8 on Linux Mint 27, built for GTK 3, GTK 4 (light and dark) and libadwaita. Click the tabs to see an example of each."
-tabs_label = "Pick a theme"
-demo_line = "Panel, window and buttons of the theme applied in Cinnamon."
-ok = "OK"
-cancel = "Cancel"
-leopard_desc = "Classic Aqua: fine pinstripes, blue gel buttons, gumdrops and glass windows."
-yosemite_desc = "Flat and light: translucent bars, #2975E9 blue and soft corners."
-unity_desc = "Dark panel, left launcher and Ubuntu orange."
-vista_desc = "Aero glass: deep teal border, glowing title bar and gel buttons."
-repo_label = "The code for all four themes lives at"
-
 [notice]
 content = "This page is in Portuguese. The interface is translated."
 

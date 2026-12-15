@@ -7,38 +7,38 @@ summary: "Calculadora, trigonometria e gestão de prova: quando o material do cu
 ---
 
 Estudar ciências exatas com ferramenta emprestada é ruim. Cada site de
-calculadora quer login, cada app de anotação quer assinatura, e metade deles
-não funciona direito offline.
-
-Então eu fiz as minhas.
+calculadora quer login, cada app de anotação quer assinatura, e metade deles não
+funciona direito offline. Então eu fiz as minhas.
 
 ## Float Suite
 
-O **Float Suite** é uma caixa de ferramentas web para gente criativa e
-acadêmica. A regra é simples e aparece na descrição do projeto: sem conta, sem
-nuvem. O que você digita fica no seu navegador.
+O [Float Suite](https://floatingskies.github.io/float-suite/) é uma caixa de
+ferramentas web para gente criativa e acadêmica. A regra aparece na descrição do
+projeto: sem conta, sem nuvem. O que você digita fica no seu navegador.
 
 Isso resolve três coisas de uma vez:
 
-- **Privacidade.** Nota de prova não precisa ir para servidor de terceiro.
-- **Disponibilidade.** Não depende de login, não expira.
+- **Privacidade.** Nota de prova não precisa ir para o servidor de terceiro.
+- **Disponibilidade.** Não depende de login e não expira.
 - **Simplicidade.** Sem painel, sem permissão, sem onboarding.
 
 ## Schemática
 
-O **Schemática** é a ferramenta multifuncional para estudantes, professores e
-acadêmicos de ciências exatas e naturais. A ideia é juntar cálculo, conversão e
-organização no mesmo lugar, em vez de abrir seis abas.
+O [Schemática](https://github.com/floatingskies/schematica) é a ferramenta
+multifuncional para estudantes, professores e acadêmicos de ciências exatas e
+naturais. A ideia é juntar cálculo, conversão e organização no mesmo lugar, em
+vez de abrir seis abas.
 
 É o projeto que eu mais uso no dia a dia de estudo.
 
 ## Trigono
 
-O **Trigono** nasceu de uma necessidade específica: trigonometria e gestão de
-prova acadêmica. Não é só a calculadora de seno e cosseno. Tem a parte chata do
-processo: organizar avaliação, guardar resultado, conferir.
+O [Trigono](https://github.com/floatingskies/trigono) nasceu de uma necessidade
+específica: trigonometria e gestão de prova acadêmica. Não é só a calculadora de
+seno e cosseno; tem a parte chata do processo, que é organizar a avaliação,
+guardar o resultado e conferir.
 
-Ferramenta de estudo boa é aquela que conhece o fluxo, não só a fórmula.
+Ferramenta de estudo boa é a que conhece o fluxo, não só a fórmula.
 
 ## Anotações de física
 
@@ -47,7 +47,7 @@ Markdown, fórmulas, exercício resolvido. Não tem interface, não tem release.
 material de estudo versionado.
 
 Ter isso no Git resolve um problema real: quando eu reviso um assunto, vejo o
-que eu escrevi antes e corrijo. Estudar vira histórico, não recomeço.
+que escrevi antes e corrijo. Estudar vira histórico, não recomeço.
 
 ## O que eu levo disso
 
@@ -58,12 +58,10 @@ uma tarefa. Nenhum tenta ser plataforma.
 não cai.
 
 **Quem constrói entende.** Fazer a calculadora me obrigou a entender a matéria
-de outro jeito. Isso vale mais que a ferramenta.
+de outro jeito. Isso vale mais do que a ferramenta.
 
-## O que não prometo
+## O que eu não prometo
 
-Não tem sincronização entre dispositivos. Não tem colaboração. Não tem IA
-corrigindo exercício. Se um dia fizer sentido, eu faço — mas a versão de hoje
-já resolve o problema de hoje.
-
-E resolve de graça, sem conta, sem anúncio. Esse é o padrão.
+Não tem sincronização entre dispositivos, colaboração nem IA corrigindo
+exercício. Se um dia fizer sentido, eu faço. Mas a versão de hoje já resolve o
+problema de hoje, de graça, sem conta e sem anúncio.

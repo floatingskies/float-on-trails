@@ -1,18 +1,19 @@
 ---
 title: "Pages sem link quebrado: o problema do base_url"
 date: "2026-11-20"
-leitura: 6
+leitura: 5
 tags: [deploy, github pages, gitlab pages, web]
-summary: "O site funciona local, quebra no deploy e ninguém sabe por quê. Quase sempre é o mesmo detalhe: o site não mora na raiz."
+summary: "O site funciona local, quebra no deploy e ninguém entende. Quase sempre é o mesmo detalhe: o site não mora na raiz."
 ---
 
-Esse é o bug mais comum de site estático, e o mais chato de explicar:
+Existe um bug que aparece em quase todo site estático publicado pela primeira
+vez:
 
 > "Funciona local. No GitHub Pages, o CSS some."
 
-Não é cache. Não é o Jekyll. É o caminho.
+Não é cache, nem Jekyll, nem o navegador. É o caminho.
 
-## Onde o site realmente mora
+## Onde o site mora de verdade
 
 | Onde | URL pública | Caminho base |
 | --- | --- | --- |
@@ -24,23 +25,24 @@ Não é cache. Não é o Jekyll. É o caminho.
 
 Se o HTML diz `href="/assets/style.css"`, o navegador pede
 `https://usuario.github.io/assets/style.css`. O arquivo está em
-`https://usuario.github.io/repo/assets/style.css`. Erro 404. A página aparece
-sem estilo e todos os links levam para o lugar errado.
+`https://usuario.github.io/repo/assets/style.css`. Erro 404: a página abre sem
+estilo e todos os links levam para o lugar errado.
 
 ## A correção errada
 
-A correção errada é escrever o prefixo na mão:
+A tentação é escrever o prefixo na mão:
 
 ```html
 <link rel="stylesheet" href="/repo/assets/style.css">
 ```
 
-Funciona até você rodar local, ou renomear o repositório, ou mudar para domínio
-próprio. Aí você edita vinte arquivos e erra três.
+Isso funciona até o primeiro dia em que você roda o site local, renomeia o
+repositório ou muda para um domínio próprio. Aí você edita vinte arquivos e
+erra três.
 
 ## A correção certa
 
-Uma função, um valor de configuração:
+Uma função e um valor de configuração:
 
 ```html
 <link rel="stylesheet" href="{{ url('/assets/style.css') }}">
@@ -52,20 +54,19 @@ Uma função, um valor de configuração:
 base_url = "/repo"
 ```
 
-`url()` coloca o prefixo. O template não sabe onde o site mora, e não precisa.
+O template não sabe onde o site mora, e não precisa saber. `url()` coloca o
+prefixo. Nos meus geradores, ela segue quatro regras:
 
-Regras que eu implementei nos meus geradores:
-
-- Prefixo sempre com barra inicial e sem barra final. `repo/` e `repo` viram
-  `/repo`.
-- Link externo (`https://`, `mailto:`, `#âncora`) passa intacto.
-- `?query` e `#hash` sobrevivem.
-- Barra duplicada é colapsada.
+- O prefixo sempre tem barra inicial e nunca barra final: `repo/` e `repo`
+  viram `/repo`.
+- Links externos (`https://`, `mailto:`, `#âncora`) passam sem mudança.
+- `?query` e `#hash` sobrevivem ao processo.
+- Barras duplicadas são reduzidas a uma.
 
 ## No CI, sem editar arquivo
 
-Repositório de projeto e site de usuário usam o mesmo código. Então o valor do
-`base_url` tem que sair do ambiente:
+Repositório de projeto e site de usuário rodam o mesmo código. Por isso o
+`base_url` precisa vir do ambiente:
 
 ```bash
 # GitHub Actions
@@ -85,29 +86,30 @@ fi
 build --base-url "$BASE"
 ```
 
-Um workflow serve para todos os repositórios. Ninguém esquece de trocar o
-prefixo.
+Assim um único workflow serve para todos os repositórios, e ninguém esquece de
+trocar o prefixo.
 
-## E o preview?
+## O preview também precisa simular
 
-Se o build usa `/repo`, o preview também precisa simular isso:
+Se o build usa `/repo`, o servidor local tem que fazer o mesmo:
 
 ```bash
 trails serve --base-url /repo
 ```
 
-O servidor manda `/` para `/repo/` e resolve `/repo/sobre` como `/sobre`. Também
-aceita `/sobre` puro, porque link antigo no seu bloco de notas não deveria
-quebrar. O prefixo só casa por segmento inteiro: `/repo-antigo` não é
+O servidor manda `/` para `/repo/` e resolve `/repo/sobre` como `/sobre`. Ele
+também aceita `/sobre` puro, porque um link antigo no seu bloco de notas não
+deveria quebrar. E o prefixo só casa por segmento inteiro: `/repo-antigo` não é
 `/repo`.
 
 ## Checklist antes de publicar
 
-1. `base_url` correto para o destino.
-2. Todo `href`/`src` interno passa por `url()`.
-3. Build gerado e aberto a partir de um servidor, não por `file://`.
-4. Rota inexistente mostra o seu `404.html`.
+1. O `base_url` está certo para o destino.
+2. Todo `href` e `src` interno passa por `url()`.
+3. O build foi aberto por um servidor, não por `file://`.
+4. Uma rota inexistente mostra o seu `404.html`.
 5. Uma página de coleção (`/posts/algo`) abre sem `.html`.
 6. CSS e imagens carregam com o prefixo.
 
-Seis itens. Cinco minutos. Evita a mensagem "por que o site está sem estilo?".
+São seis itens e cinco minutos. É o que evita a pergunta "por que o site está
+sem estilo?".

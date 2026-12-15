@@ -1,16 +1,16 @@
 ---
 title: "Pages without broken links: the base_url problem"
 date: "2026-11-20"
-leitura: 6
+leitura: 5
 tags: [deploy, github pages, gitlab pages, web]
-summary: "The site works local, breaks on deploy and nobody knows why. It is almost always the same detail: the site does not live at the root."
+summary: "The site works locally, breaks on deploy and nobody knows why. It is almost always the same detail: the site does not live at the root."
 ---
 
-This is the most common static site bug, and the hardest to explain:
+There is a bug that shows up on almost every static site at its first deploy:
 
-> "It works local. On GitHub Pages the CSS is gone."
+> "It works locally. On GitHub Pages, the CSS is gone."
 
-It is not the cache. It is not Jekyll. It is the path.
+It is not cache, not Jekyll, not the browser. It is the path.
 
 ## Where the site really lives
 
@@ -24,27 +24,27 @@ It is not the cache. It is not Jekyll. It is the path.
 
 If the HTML says `href="/assets/style.css"`, the browser asks for
 `https://user.github.io/assets/style.css`. The file is at
-`https://user.github.io/repo/assets/style.css`. Error 404. The page shows
+`https://user.github.io/repo/assets/style.css`. Error 404: the page opens
 without style and every link goes to the wrong place.
 
 ## The wrong fix
 
-The wrong fix is to write the prefix by hand:
+The temptation is to write the prefix by hand:
 
 ```html
 <link rel="stylesheet" href="/repo/assets/style.css">
 ```
 
-It works until you run local, or rename the repository, or move to your own
-domain. Then you edit twenty files and get three wrong.
+That works until the first day you run the site locally, rename the repository
+or move to your own domain. Then you edit twenty files and miss three.
 
 ## The right fix
 
-One function, one config value:
+One function and one setting:
 
 ```html
 <link rel="stylesheet" href="{{ url('/assets/style.css') }}">
-<a href="{{ url('/sobre') }}">About</a>
+<a href="{{ url('/about') }}">About</a>
 ```
 
 ```toml
@@ -52,21 +52,19 @@ One function, one config value:
 base_url = "/repo"
 ```
 
-`url()` adds the prefix. The template does not know where the site lives, and
-does not need to.
+The template does not know where the site lives, and it does not need to.
+`url()` adds the prefix. In my generators it follows four rules:
 
-Rules I implemented in my generators:
-
-- Prefix always with a leading slash and no trailing slash. `repo/` and `repo`
-  become `/repo`.
-- An external link (`https://`, `mailto:`, `#anchor`) passes untouched.
+- The prefix always starts with a slash and never ends with one: `repo/` and
+  `repo` become `/repo`.
+- External links (`https://`, `mailto:`, `#anchor`) pass through untouched.
 - `?query` and `#hash` survive.
-- A doubled slash is collapsed.
+- Repeated slashes are collapsed into one.
 
 ## In CI, without editing files
 
-A project repository and a user site use the same code. So the `base_url` value
-has to come from the environment:
+A project repository and a user site run the same code. So `base_url` has to
+come from the environment:
 
 ```bash
 # GitHub Actions
@@ -86,27 +84,29 @@ fi
 build --base-url "$BASE"
 ```
 
-One workflow serves every repository. Nobody forgets to change the prefix.
+One workflow then serves every repository, and nobody forgets to change the
+prefix.
 
-## And the preview?
+## The preview has to match
 
-If the build uses `/repo`, the preview must simulate it too:
+If the build uses `/repo`, the local server must do the same:
 
 ```bash
 trails serve --base-url /repo
 ```
 
-The server sends `/` to `/repo/` and resolves `/repo/about` as `/about`. It also
-accepts plain `/about`, because an old link in your notes should not break. The
-prefix only matches whole segments: `/repo-old` is not `/repo`.
+The server sends `/` to `/repo/` and resolves `/repo/about` as `/about`. It
+also accepts plain `/about`, because an old link in your notes should not
+break. And the prefix only matches a whole segment: `/repo-old` is not `/repo`.
 
 ## Checklist before publishing
 
-1. `base_url` correct for the target.
-2. Every internal `href`/`src` goes through `url()`.
-3. Build opened from a server, not through `file://`.
+1. `base_url` is right for the destination.
+2. Every internal `href` and `src` goes through `url()`.
+3. The build was opened from a server, not from `file://`.
 4. A missing route shows your `404.html`.
 5. A collection page (`/posts/something`) opens without `.html`.
 6. CSS and images load with the prefix.
 
-Six items. Five minutes. It avoids the message "why is the site without style?".
+Six items, five minutes. That is what avoids the question "why does the site
+have no style?".

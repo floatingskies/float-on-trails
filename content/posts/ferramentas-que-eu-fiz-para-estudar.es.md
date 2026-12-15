@@ -3,67 +3,67 @@ title: "Herramientas que hice para estudiar"
 date: "2026-10-30"
 leitura: 5
 tags: [educación, herramientas, web]
-summary: "Calculadora, trigonometría y gestión de examen: cuando el material del curso no resuelve, yo construyo. Y el resultado acaba sirviendo a más gente."
+summary: "Calculadora, trigonometría y gestión de exámenes: cuando el material del curso no alcanza, lo construyo. Y el resultado termina sirviendo a más gente."
 ---
 
-Estudiar ciencias exactas con herramienta prestada es malo. Cada sitio de
-calculadora quiere login, cada app de notas quiere suscripción, y la mitad no
-funciona bien offline.
-
-Entonces hice las mías.
+Estudiar ciencias exactas con herramientas prestadas es malo. Cada sitio de
+calculadora pide iniciar sesión, cada app de notas pide suscripción, y la mitad
+no funciona bien sin conexión. Así que hice las mías.
 
 ## Float Suite
 
-**Float Suite** es una caja de herramientas web para gente creativa y académica.
-La regla es simple y aparece en la descripción del proyecto: sin cuenta, sin
-nube. Lo que escribes queda en tu navegador.
+[Float Suite](https://floatingskies.github.io/float-suite/) es una caja de
+herramientas web para gente creativa y académica. La regla está en la
+descripción del proyecto: sin cuenta, sin nube. Lo que escribes se queda en tu
+navegador.
 
 Eso resuelve tres cosas a la vez:
 
-- **Privacidad.** Una nota de examen no necesita ir a un servidor de terceros.
-- **Disponibilidad.** No depende de un login, no expira.
-- **Simplicidad.** Sin panel, sin permiso, sin onboarding.
+- **Privacidad.** Las notas de examen no tienen que ir al servidor de un
+  tercero.
+- **Disponibilidad.** No depende de un login y no vence.
+- **Simplicidad.** Sin panel, sin permisos, sin onboarding.
 
 ## Schemática
 
-**Schemática** es la herramienta multifunción para estudiantes, docentes y
-académicos de ciencias exactas y naturales. La idea es juntar cálculo, conversión
-y organización en el mismo lugar, en vez de abrir seis pestañas.
+[Schemática](https://github.com/floatingskies/schematica) es una herramienta
+multiuso para estudiantes, profesores y académicos de ciencias exactas y
+naturales. La idea es reunir cálculo, conversión y organización en un solo lugar
+en vez de abrir seis pestañas.
 
-Es el proyecto que más uso en el día a día de estudio.
+Es el proyecto que más uso en el día a día del estudio.
 
 ## Trigono
 
-**Trigono** nació de una necesidad específica: trigonometría y gestión de examen
-académico. No es solo la calculadora de seno y coseno. Tiene la parte aburrida del
-proceso: organizar evaluación, guardar resultado, revisar.
+[Trigono](https://github.com/floatingskies/trigono) nació de una necesidad
+concreta: trigonometría y gestión de exámenes. No es solo la calculadora de seno
+y coseno; tiene la parte aburrida del proceso: organizar la prueba, guardar el
+resultado y revisar.
 
 Una buena herramienta de estudio conoce el flujo, no solo la fórmula.
 
 ## Apuntes de física
 
 Mi repositorio de apuntes de física es el más honesto de todos: es un cuaderno.
-Markdown, fórmulas, ejercicio resuelto. No tiene interfaz, no tiene release. Es
-material de estudio versionado.
+Markdown, fórmulas, ejercicios resueltos. Sin interfaz, sin release. Es material
+de estudio versionado.
 
-Tener esto en Git resuelve un problema real: cuando repaso un tema, veo lo que
-escribí antes y corrijo. Estudiar se vuelve historia, no reinicio.
+Tenerlo en Git resuelve un problema real: cuando repaso un tema, veo lo que
+escribí antes y lo corrijo. Estudiar se vuelve historia, no un reinicio.
 
-## Lo que me llevo
+## Lo que saco de esto
 
-**Una herramienta pequeña gana a una suite gigante.** Cada uno de esos proyectos
-resuelve una tarea. Ninguno intenta ser plataforma.
+**Una herramienta pequeña gana a una suite gigante.** Cada uno de estos proyectos
+resuelve una tarea. Ninguno intenta ser una plataforma.
 
-**Offline es requisito.** Moodle cae, el wi-fi cae, el servidor cae. Un archivo
-estático no cae.
+**Offline es requisito.** Se cae Moodle, se cae el wi-fi, se cae el servidor. Un
+archivo estático no se cae.
 
-**Quien construye entiende.** Hacer la calculadora me obligó a entender la
-materia de otra manera. Eso vale más que la herramienta.
+**Quien construye, entiende.** Hacer la calculadora me obligó a entender la
+materia de otra forma. Eso vale más que la herramienta.
 
 ## Lo que no prometo
 
-No hay sincronización entre dispositivos. No hay colaboración. No hay IA
-corrigiendo ejercicios. Si un día tiene sentido, lo hago — pero la versión de hoy
-ya resuelve el problema de hoy.
-
-Y lo resuelve gratis, sin cuenta, sin anuncio. Ese es el patrón.
+No hay sincronización entre dispositivos, colaboración ni IA corrigiendo
+ejercicios. Si algún día tiene sentido, lo haré. Pero la versión de hoy ya
+resuelve el problema de hoy, gratis, sin cuenta y sin anuncios.

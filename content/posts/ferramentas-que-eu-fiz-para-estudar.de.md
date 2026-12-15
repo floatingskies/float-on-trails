@@ -1,69 +1,69 @@
 ---
-title: "Werkzeuge, die ich zum Lernen baute"
+title: "Werkzeuge, die ich zum Lernen gebaut habe"
 date: "2026-10-30"
 leitura: 5
 tags: [bildung, werkzeuge, web]
-summary: "Rechner, Trigonometrie und Prüfungsverwaltung: Wenn das Kursmaterial nicht reicht, baue ich. Und das Ergebnis hilft am Ende mehreren."
+summary: "Rechner, Trigonometrie und Klausurverwaltung: Wenn das Kursmaterial nicht reicht, baue ich es. Und am Ende hilft das Ergebnis auch anderen."
 ---
 
 Exakte Wissenschaften mit geliehenen Werkzeugen zu lernen ist schlecht. Jede
-Rechnerseite will einen Login, jede Notiz-App ein Abo, und die Hälfte
-funktioniert offline nicht richtig.
-
-Also baute ich meine.
+Rechnerseite will einen Login, jede Notiz-App ein Abo, und die Hälfte davon
+läuft offline nicht richtig. Also habe ich meine eigenen gebaut.
 
 ## Float Suite
 
-**Float Suite** ist ein Web-Werkzeugkasten für kreative und akademische Menschen.
-Die Regel ist einfach und steht in der Projektbeschreibung: kein Konto, keine
-Cloud. Was du tippst, bleibt in deinem Browser.
+[Float Suite](https://floatingskies.github.io/float-suite/) ist ein Web-Werkzeugkasten
+für kreative und akademische Arbeit. Die Regel steht in der Projektbeschreibung:
+kein Konto, keine Cloud. Was du tippst, bleibt in deinem Browser.
 
 Das löst drei Dinge auf einmal:
 
-- **Privatsphäre.** Eine Prüfungsnotiz muss nicht auf einen fremden Server.
+- **Privatsphäre.** Klausurnotizen müssen nicht auf den Server eines Dritten.
 - **Verfügbarkeit.** Es hängt nicht an einem Login und läuft nicht ab.
-- **Einfachheit.** Kein Panel, keine Berechtigung, kein Onboarding.
+- **Einfachheit.** Kein Dashboard, keine Berechtigungen, kein Onboarding.
 
 ## Schemática
 
-**Schemática** ist das Mehrzweckwerkzeug für Studierende, Lehrkräfte und
-Forschende in exakten und Naturwissenschaften. Die Idee ist, Rechnen, Umrechnen
-und Ordnen an einen Ort zu legen, statt sechs Tabs zu öffnen.
+[Schemática](https://github.com/floatingskies/schematica) ist ein
+Mehrzweckwerkzeug für Schüler, Lehrer und Akademiker in exakten und
+Naturwissenschaften. Die Idee ist, Rechnen, Umrechnen und Organisieren an einen
+Ort zu bringen, statt sechs Tabs zu öffnen.
 
-Es ist das Projekt, das ich im Lernalltag am meisten nutze.
+Es ist das Projekt, das ich im Lernalltag am meisten benutze.
 
 ## Trigono
 
-**Trigono** entstand aus einem konkreten Bedarf: Trigonometrie und Verwaltung von
-Prüfungen. Es ist nicht nur ein Sinus- und Kosinusrechner. Es hat den lästigen
-Teil: Prüfung ordnen, Ergebnis speichern, prüfen.
+[Trigono](https://github.com/floatingskies/trigono) entstand aus einem konkreten
+Bedarf: Trigonometrie und Klausurverwaltung. Es ist nicht nur der Sinus- und
+Kosinusrechner; es hat den langweiligen Teil des Ablaufs: die Prüfung
+organisieren, das Ergebnis behalten, nachprüfen.
 
 Ein gutes Lernwerkzeug kennt den Ablauf, nicht nur die Formel.
 
 ## Physiknotizen
 
-Mein Repository mit Physiknotizen ist das ehrlichste von allen: Es ist ein Heft.
-Markdown, Formeln, gelöste Aufgaben. Keine Oberfläche, kein Release. Es ist
-versioniertes Lernmaterial.
+Mein Repository mit Physiknotizen ist das ehrlichste von allen: Es ist ein
+Heft. Markdown, Formeln, gelöste Aufgaben. Keine Oberfläche, kein Release.
+Versioniertes Lernmaterial.
 
-Das in Git zu haben löst ein echtes Problem: Wenn ich ein Thema wiederhole, sehe
-ich, was ich früher schrieb, und korrigiere es. Lernen wird Verlauf statt Neustart.
+Das in Git zu haben löst ein echtes Problem: Wenn ich ein Thema wiederhole,
+sehe ich, was ich vorher geschrieben habe, und korrigiere es. Lernen wird
+Geschichte statt Neustart.
 
 ## Was ich daraus mitnehme
 
-**Ein kleines Werkzeug gewinnt gegen eine riesige Suite.** Jedes dieser Projekte
-löst eine Aufgabe. Keines versucht, Plattform zu sein.
+**Ein kleines Werkzeug schlägt eine riesige Suite.** Jedes dieser Projekte löst
+eine Aufgabe. Keines versucht, eine Plattform zu sein.
 
-**Offline ist Voraussetzung.** Moodle fällt aus, das WLAN fällt aus, der Server
-fällt aus. Eine statische Datei nicht.
+**Offline ist Pflicht.** Die Lernplattform fällt aus, das WLAN fällt aus, der
+Server fällt aus. Eine statische Datei nicht.
 
-**Wer baut, versteht.** Den Rechner zu bauen zwang mich, das Fach anders zu
-verstehen. Das ist mehr wert als das Werkzeug.
+**Wer baut, versteht.** Der Rechner zwang mich, das Fach anders zu verstehen.
+Das ist mehr wert als das Werkzeug.
 
 ## Was ich nicht verspreche
 
-Keine Synchronisierung zwischen Geräten. Keine Zusammenarbeit. Keine KI, die
-Aufgaben korrigiert. Wenn es irgendwann Sinn ergibt, mache ich es — aber die
-heutige Fassung löst das heutige Problem.
-
-Und sie löst es kostenlos, ohne Konto, ohne Werbung. Das ist der Standard.
+Es gibt keinen Abgleich zwischen Geräten, keine Zusammenarbeit und keine KI, die
+Aufgaben korrigiert. Wenn es irgendwann Sinn ergibt, mache ich es. Aber die
+heutige Version löst das heutige Problem, kostenlos, ohne Konto und ohne
+Werbung.

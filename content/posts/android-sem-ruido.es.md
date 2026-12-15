@@ -3,65 +3,67 @@ title: "Android sin ruido: Quiet y NoteFlow"
 date: "2026-07-23"
 leitura: 4
 tags: [android, kotlin, privacidad]
-summary: "Un bloqueador de llamadas por lista blanca y un cuaderno de bolsillo. Dos apps que existen porque el teléfono debería servirme a mí, no al contrario."
+summary: "Un bloqueador de llamadas por lista blanca y una libreta de bolsillo. Dos apps que existen porque el celular debería servirme a mí, no al revés."
 ---
 
-Mi teléfono se volvió un lugar ruidoso. Llamada de robot, spam, estafa, número
-desconocido a las 19 h. La solución del mercado es instalar una app que pide
-permiso para todo, muestra anuncio y manda tus contactos a un servidor.
+Mi celular se volvió un lugar ruidoso. Llamadas de robot, spam, estafas, un
+número desconocido a las siete de la tarde. La respuesta del mercado es una app
+que pide todos los permisos, muestra anuncios y manda tus contactos a un
+servidor.
 
 Yo hice lo contrario.
 
 ## Quiet
 
 **Quiet** bloquea llamadas no deseadas con una lista blanca: si el número no está
-en los contactos autorizados, la llamada se corta, sin alerta y sin
-notificación.
+en los contactos permitidos, la llamada se corta, sin sonar y sin notificación.
 
-Lo importante es el modelo. No es una lista de bloqueo que alimentas para
-siempre. Es una lista de permiso. Silencio es el patrón; lo que importa pasa.
+Lo que importa es el modelo. No es una lista de bloqueo que alimentas para
+siempre; es una lista de permiso. El silencio es el defecto, y solo pasa lo que
+importa. Tres razones:
 
-Por qué lista blanca:
-
-- **La estafa cambia de número.** La lista negra corre detrás. La lista blanca no.
-- **Un número desconocido rara vez es urgente.** Quien necesita habla por otro
+- **La estafa cambia de número.** La lista negra va detrás; la blanca no.
+- **Un número desconocido rara vez es urgente.** Quien te necesita usa otro
   canal.
-- **Menos decisión.** No hay "¿lo bloqueo?". Ya está bloqueado.
+- **Menos decisiones.** No existe "¿lo bloqueo?". Ya está bloqueado.
 
-El proyecto es gratis, sin anuncio, sin paywall y sin rastreo de datos. Es una
-app Kotlin, con código abierto y APK publicado en las releases.
+Quiet es gratis, sin anuncios, sin paywall y sin rastreo. Es una app Kotlin, de
+código abierto, con el APK en las releases de
+[GitHub](https://github.com/floatingskies/quiet).
 
-El costo honesto: la llamada de un número nuevo se bloquea. Eso es el recurso,
-no el defecto. Quien necesita recibir de cualquier número no es el público.
+El costo es honesto: una llamada de un número nuevo se bloquea. Eso es la
+función, no el defecto. Quien necesita atender cualquier número no es el público.
 
 ## NoteFlow
 
-**NoteFlow** es una app de anotación, garabato y diario. También en Kotlin. Existe
+**NoteFlow** es una app de notas, garabatos y diario, también en Kotlin. Existe
 porque abrir una app que pide cuenta para escribir dos líneas es absurdo.
 
-Escribir en el celular debería ser como escribir en papel: abre, escribe, cierra.
-Sin sincronización obligatoria, sin suscripción, sin "actualiza para exportar".
+Escribir en el celular debería ser como escribir en papel: abrir, escribir,
+cerrar. Sin sincronización obligatoria, sin suscripción, sin "mejora tu plan
+para exportar".
 
 ## Lo que los dos tienen en común
 
-- **Local primero.** El dato queda en el aparato.
-- **Sin cuenta.** No hay registro, no hay login, no hay perfil.
-- **Una función.** Quiet bloquea. NoteFlow anota. Nada de "súper app".
+- **Local primero.** El dato se queda en el aparato.
+- **Sin cuenta.** Sin registro, sin login, sin perfil.
+- **Una función.** Quiet bloquea; NoteFlow anota. Nada de "super app".
 - **Código abierto.** Se puede leer, compilar y cambiar.
 
-## Lo que aprendí con Android
+## Lo que aprendí de Android
 
-El permiso es diseño. Cada permiso que pide la app es una promesa que le haces al
-usuario. Una app que pide contactos, teléfono, almacenamiento y ubicación para
-funcionar simplemente no merece confianza.
+El permiso es diseño. Cada permiso que pide una app es una promesa a quien la
+usa. Una app que pide contactos, teléfono, almacenamiento y ubicación para
+funcionar no merece confianza.
 
-También aprendí que el sistema es hostil con la app pequeña: la actualización de
-SDK rompe, el fabricante mata el proceso en segundo plano, la tienda cobra tasa.
-Publicar un APK directo en GitHub resuelve la distribución y devuelve el control.
+También aprendí que el sistema es hostil con las apps pequeñas: una
+actualización del SDK rompe, el fabricante mata el proceso en segundo plano, la
+tienda cobra una tasa. Publicar el APK directo en GitHub resuelve la
+distribución y devuelve el control.
 
-## El patrón que quiero
+## El estándar que quiero
 
-El software debería desaparecer cuando no se usa. Quiet no aparece. NoteFlow abre
-cuando lo llamo.
+El software debería desaparecer cuando no se usa. Quiet no aparece. NoteFlow se
+abre cuando lo llamo.
 
-Eso es todo lo que pido a una app de celular.
+Eso es todo lo que le pido a una app de celular.

@@ -1,76 +1,75 @@
 ---
-title: "Quiet ist gewachsen: Anrufsperre mit echten Regeln"
+title: "Quiet ist gewachsen: Anrufblocker mit echten Regeln"
 date: "2026-12-09"
-leitura: 6
-tags: [android, kotlin, datenschutz, werkzeuge]
-summary: "Die App ist nicht mehr nur eine Whitelist. Sie bekam Nachtmodus, Pause, Sperre nach Vorwahl, durchsuchbaren Verlauf und CSV-Export."
+leitura: 5
+tags: [android, kotlin, privatsphäre, werkzeuge]
+summary: "Die App ist nicht mehr nur eine Whitelist. Sie bekam Nachtmodus, Pause, Vorwahl-Blockierung, durchsuchbaren Verlauf und CSV-Export."
 ---
 
-Im Juli schrieb ich über [Quiet](https://github.com/floatingskies/quiet), eine
-Android-App, die Anrufe per Whitelist blockiert. Die Idee bleibt: Steht die Nummer
-nicht auf der Erlaubnisliste, klingelt es nicht.
+Im Juli habe ich über [Quiet](https://github.com/floatingskies/quiet)
+geschrieben, eine Android-App, die Anrufe per Whitelist blockiert. Die Idee ist
+gleich geblieben: Steht die Nummer nicht auf der Erlaubnisliste, klingelt das
+Telefon nicht.
 
-Geändert hat sich, dass die Whitelist allein zu hart war. Manchmal wartest du auf
-einen Anruf von einer neuen Nummer. Manchmal willst du nur nachts Ruhe. Manchmal
-willst du eine ganze Vorwahl sperren, nicht jede Nummer.
+Was sich geändert hat, ist der Rest. Eine Whitelist allein war zu streng.
+Manchmal wartet man auf einen Anruf von einer neuen Nummer, manchmal will man
+nur nachts Ruhe, manchmal will man eine ganze Vorwahl sperren und nicht jede
+Nummer. Also ist die App gewachsen.
 
-Also wuchs die App. Dieser Beitrag handelt davon.
+## Was neu ist
 
-## Was dazukam
+- **Geplanter Nachtmodus**, mit Prüfung des Zeitfensters.
+- **Temporäre Pause** für 1, 8 oder 24 Stunden, mit automatischer Rückkehr.
+- **Blockieren nach Vorwahl oder Präfix**, um eine ganze Region zu stoppen.
+- **Blockieren privater und internationaler Anrufe**, jeweils mit eigenem
+  Schalter.
+- **Eine Sperrliste**, die die Vertrauensliste schlägt.
+- **Notfall-Ausnahme.** 190, 192, 193, 197, 112 und 911 kommen durch, wenn du
+  sie einschaltest.
+- **Häufiger Anrufer.** Ab drei Versuchen markiert die App die Nummer.
+- **Durchsuchbarer lokaler Verlauf**, mit Datumsfilter, und **CSV-Export**.
+- **Sicherung und Wiederherstellung als JSON**, ohne vorhandene Kontakte zu
+  überschreiben.
+- **Kontaktimport mit einem Tipp.**
+- Helles, dunkles oder System-Theme, mit Material-Design-3-Oberfläche.
 
-- **Geplanter Nachtmodus.** Du wählst die Zeiten, und die App blockiert nachts
-  alles, mit Prüfung des Zeitraums.
-- **Kurze Pause** für 1, 8 oder 24 Stunden, mit automatischer Rückkehr.
-- **Sperre nach Vorwahl oder Präfix.** Du kannst eine ganze Region sperren.
-- **Sperre privater und internationaler Anrufe**, jede mit eigener Option.
-- **Eine Sperrliste**, die über der Vertrauensliste steht.
-- **Notfall-Ausnahme.** 190, 192, 193, 197, 112 und 911 kommen durch, wenn du die
-  Option anschaltest.
-- **Häufiger Anrufer.** Drei Versuche oder mehr und die App markiert die Nummer.
-- **Durchsuchbarer lokaler Verlauf**, mit Filtern nach Zeitraum, und **CSV-Export**.
-- **JSON-Sicherung und Wiederherstellung**, ohne vorhandene Kontakte zu ersetzen.
-- **Kontaktimport** mit einem Tippen.
-- Helles, dunkles oder System-Theme, und eine Oberfläche in Material Design 3.
+## Die Whitelist bleibt im Zentrum
 
-## Die Whitelist bleibt das Zentrum
+Nichts davon ändert die Hauptregel: Stille ist der Standard, und nur Wichtiges
+kommt durch. Die neuen Optionen sind für die Ausnahme da, nicht um die App in
+eine endlose Einstellungsseite zu verwandeln. Wer nur Stille will, installiert
+sie, importiert die Kontakte und vergisst sie.
 
-Nichts davon ändert die Hauptregel. Die Vorgabe ist Stille; was zählt, kommt durch.
-
-Die neuen Optionen sind für den Ausnahmefall da, nicht um eine App mit endlosen
-Einstellungen zu werden. Wer nur Stille will, installiert, importiert Kontakte und
-vergisst es.
-
-Eine Entscheidung behielt ich: Eine leere Liste blockiert alles. Es ist
-beängstigend, und es ist richtig. Wer die Liste nicht baut, bekommt keine
-erfundene.
+Eine Entscheidung habe ich behalten: Eine leere Liste blockiert alles. Das ist
+unheimlich, und es ist richtig. Wenn du die Liste nicht gebaut hast, erfindet
+die App keine.
 
 ## Der ehrliche Preis
 
-Die App kommt weiter als Debug-APK. Das heißt:
+Quiet wird noch als Debug-APK verteilt. Das heißt:
 
-- Sie ist in keinem Store.
-- Builds aus verschiedenen CI-Läufen können verschiedene Signaturen haben, also
-  musst du vor einem Update vielleicht deinstallieren.
-- Es gibt keine Synchronisierung zwischen Geräten. Die Liste bleibt im Telefon.
+- Es ist in keinem Store.
+- Builds verschiedener CI-Läufe können verschiedene Signaturen haben; du musst
+  vielleicht vor dem Update deinstallieren.
+- Es gibt keinen Abgleich zwischen Geräten. Die Liste bleibt auf dem Telefon.
 
-Für das, was die App tut, ist mir das lieber so. Ein Anrufblocker mit Konto und
+Für das, was die App tut, ist mir das lieber. Ein Anrufblocker mit Konto und
 Cloud wäre ein Blocker, der deine Kontakte woanders aufbewahrt.
 
 ## Projektseite
 
-Quiet bekam eine Seite unter
-[floatingskies.github.io/quiet](https://floatingskies.github.io/quiet). Sie hat
-eine Beschreibung, Bilder und den Link zur neuesten APK.
+Quiet hat eine Seite unter
+[floatingskies.github.io/quiet](https://floatingskies.github.io/quiet) bekommen,
+mit Beschreibung, Bildschirmfotos und dem Link zum neuesten APK. Das APK direkt
+auf GitHub zu veröffentlichen löste die Verteilung; die Seite löste die Frage,
+was das Projekt eigentlich ist.
 
-Die APK direkt auf GitHub zu veröffentlichen löste die Verteilung, aber ohne Seite
-wirkte das Projekt verlassen. Jetzt gibt es einen Ort zum Hinschicken, wenn jemand
-fragt, was es ist.
+## Was kommt
 
-## Was als Nächstes kommt
-
-- Den Nachtmodus mit dem Systemwecker auf verschiedenen Geräten testen.
+- Den Nachtmodus mit dem Systemwecker auf verschiedenen Telefonen testen.
 - Den Import von Nummern mit seltsamer Formatierung verbessern.
-- Eine signierte Fassung veröffentlichen, damit Updates ohne Deinstallation gehen.
+- Einen signierten Build veröffentlichen, damit Updates kein Deinstallieren
+  brauchen.
 
-Der Code ist auf [floatingskies/quiet](https://github.com/floatingskies/quiet).
+Der Code liegt auf [floatingskies/quiet](https://github.com/floatingskies/quiet).
 Es ist Kotlin, ohne Werbung, ohne Paywall und ohne Tracking.

@@ -48,20 +48,6 @@ lead = "地址有误，或者页面在上次访问后移动了。"
 home = "回到首页"
 projects = "查看项目"
 
-[themes]
-eyebrow = "四套主题"
-title = "四套主题，四种系统"
-lead = "OS X Leopard、OS X Yosemite、Unity 7 和 Windows Vista：为 Linux Mint 27 的 Cinnamon 6.8 制作的四个主题，支持 GTK 3、GTK 4（浅色和深色）和 libadwaita。点击标签查看每个主题的示例。"
-tabs_label = "选择主题"
-demo_line = "在 Cinnamon 中应用主题后的面板、窗口和按钮。"
-ok = "确定"
-cancel = "取消"
-leopard_desc = "经典 Aqua：细条纹、蓝色凝胶按钮、糖果色圆点和玻璃窗口。"
-yosemite_desc = "扁平轻巧：半透明栏、#2975E9 蓝色和柔和的圆角。"
-unity_desc = "深色面板、左侧启动器和 Ubuntu 橙色。"
-vista_desc = "Aero 玻璃：深青色边框、发光的标题栏和凝胶按钮。"
-repo_label = "四个主题的代码在"
-
 [notice]
 content = "此页面为葡萄牙语。界面已翻译。"
 

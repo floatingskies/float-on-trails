@@ -48,20 +48,6 @@ lead = "Die Adresse ist falsch, oder die Seite ist seit dem letzten Besuch umgez
 home = "Zurück zum Start"
 projects = "Projekte ansehen"
 
-[themes]
-eyebrow = "vier Themes"
-title = "Vier Themes, vier Systeme"
-lead = "OS X Leopard, OS X Yosemite, Unity 7 und Windows Vista: vier Themes für Cinnamon 6.8 unter Linux Mint 27, gebaut für GTK 3, GTK 4 (hell und dunkel) und libadwaita. Klicke auf die Reiter, um ein Beispiel von jedem zu sehen."
-tabs_label = "Theme wählen"
-demo_line = "Leiste, Fenster und Schaltflächen des Themes in Cinnamon."
-ok = "OK"
-cancel = "Abbrechen"
-leopard_desc = "Klassisches Aqua: feine Streifen, blaue Gel-Knöpfe, Gumdrops und Glasfenster."
-yosemite_desc = "Flach und leicht: durchsichtige Leisten, Blau #2975E9 und weiche Ecken."
-unity_desc = "Dunkle Leiste, Starter links und das Orange von Ubuntu."
-vista_desc = "Aero Glass: petrolfarbener Rand, leuchtende Titelleiste und Gel-Knöpfe."
-repo_label = "Der Code aller vier Themes liegt auf"
-
 [notice]
 content = "Diese Seite ist auf Portugiesisch. Die Oberfläche ist übersetzt."
 
