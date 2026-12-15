@@ -18,10 +18,12 @@ Niri es un compositor de ventanas en columnas que se desplazan en horizontal.
 No hay barra de título, no hay minimizar, y ahora ordeno las ventanas con una
 tecla en vez del ratón. En la pantalla pequeña de mi portátil, eso cambió el día.
 
-El **Amriel Shell** vino conmigo. Es un plugin de Noctalia, y Noctalia sigue
-debajo: la barra, el menú, los widgets y los atajos son míos, pero quien dibuja
-es él. Probé quitar esa capa y volví atrás. El plugin es pequeño, fácil de leer,
-y hace lo que quiero sin que yo mantenga un compositor entero.
+El **Amriel Shell** vino conmigo, y no es el Noctalia de fábrica. Los archivos
+del Amriel traen su propia configuración de Noctalia y el plugin
+`amriel/amriel`, que dibuja el menú, el estante de widgets, el panel de ajustes
+y los widgets de la barra. Noctalia queda solo como base para la barra, las
+notificaciones, la pantalla de bloqueo y el fondo. Quien instala Amriel no ve el
+diseño de fábrica: ve el mío.
 
 Lo que más me gusta del conjunto: `amriel-doctor` me dice qué está roto antes
 de perder una tarde, el panel de atajos lee `niri/config.kdl` y traduce cada

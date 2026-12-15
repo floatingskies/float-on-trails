@@ -18,10 +18,12 @@ Niri is a window compositor with columns that scroll sideways. There is no
 titlebar, no minimise, and I now arrange windows with a key instead of the
 mouse. On the small screen of my laptop, that changed my day.
 
-The **Amriel Shell** came along. It is a Noctalia plugin, and Noctalia stays
-underneath: the bar, the menu, the widgets and the keys are mine, but Noctalia
-draws them. I tried to remove that layer and went back. The plugin is small,
-easy to read, and does what I want without me keeping a whole compositor.
+The **Amriel Shell** came along, and it is not the stock Noctalia. The Amriel
+files bring their own Noctalia configuration and the `amriel/amriel` plugin,
+which draws the menu, the widget shelf, the settings panel and the bar widgets.
+Noctalia stays only as the base for the bar, notifications, lock screen and
+wallpaper. Whoever installs Amriel does not see the factory layout: they see
+mine.
 
 What I like most in the set: `amriel-doctor` tells me what is broken before I
 lose an afternoon, the keybind panel reads `niri/config.kdl` and turns every key

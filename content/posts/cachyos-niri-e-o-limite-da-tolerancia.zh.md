@@ -15,9 +15,10 @@ summary: "我把 Omarchy 换成了 CachyOS 加 Niri，Amriel Shell 成了我的�
 不用我背命令。Niri 是让窗口排成横向滚动列的合成器。没有标题栏，没有最小化，我现在
 用按键排窗口，不用鼠标。在笔记本的小屏幕上，这改变了我的一天。
 
-**Amriel Shell** 也跟着来。它是 Noctalia 的插件，Noctalia 留在下面：状态栏、菜单、
-组件和快捷键是我的，但画出来的是它。我试过去掉这一层，后来又回来了。插件很小，
-好读，做我想做的事，不用我维护一整个合成器。
+**Amriel Shell** 也跟着来，它不是出厂的 Noctalia。Amriel 的文件带来自己的 Noctalia
+配置和 `amriel/amriel` 插件，画出菜单、组件架、设置面板和状态栏组件。Noctalia 只
+作为状态栏、通知、锁屏和壁纸的底座留下。装 Amriel 的人看到的不是出厂布局，而是
+我的。
 
 这套东西里我最喜欢：`amriel-doctor` 在我浪费一个下午之前告诉我哪里坏了；快捷键面板
 读 `niri/config.kdl`，把每个键翻成平常的话；CachyOS 更新不闹脾气。这是一个我能一个个

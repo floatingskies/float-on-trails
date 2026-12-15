@@ -19,11 +19,12 @@ seitlich scrollen. Es gibt keine Titelleiste, kein Minimieren, und ich ordne
 Fenster jetzt mit einer Taste statt mit der Maus. Auf dem kleinen Bildschirm
 meines Laptops hat das meinen Tag verändert.
 
-Der **Amriel Shell** kam mit. Er ist ein Noctalia-Plugin, und Noctalia bleibt
-darunter: Leiste, Menü, Widgets und Tasten sind meine, aber Noctalia zeichnet
-sie. Ich habe versucht, diese Schicht zu entfernen, und bin zurückgegangen. Das
-Plugin ist klein, leicht zu lesen, und tut, was ich will, ohne dass ich einen
-ganzen Compositor pflege.
+Der **Amriel Shell** kam mit, und er ist nicht das Standard-Noctalia. Die
+Amriel-Dateien bringen ihre eigene Noctalia-Konfiguration und das Plugin
+`amriel/amriel` mit, das Menü, Widget-Regal, Einstellungen und die Widgets der
+Leiste zeichnet. Noctalia bleibt nur als Basis für Leiste, Benachrichtigungen,
+Sperrbildschirm und Hintergrund. Wer Amriel installiert, sieht nicht das
+Werkslayout, sondern meines.
 
 Am besten gefällt mir am Ganzen: `amriel-doctor` sagt mir, was kaputt ist, bevor
 ich einen Nachmittag verliere, das Panel für die Tasten liest `niri/config.kdl`
