@@ -87,7 +87,7 @@ Looking at the list, the pattern is clear: I build tools that do not ask for
 permission. No account, no subscription, no telemetry, no server in the middle.
 The software runs on the person's machine and the data stays there.
 
-It is not a crusade against companies. It is a cost choice. Every login is a door
+It is not a fight against companies. It is a cost choice. Every login is a door
 that can close; every server is an account that can end. A folder of static files
 and a small binary last longer than the business model that created them.
 

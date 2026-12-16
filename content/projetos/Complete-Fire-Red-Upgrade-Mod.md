@@ -1,5 +1,5 @@
 ---
-title: "Complete Fire Red Upgrade — Mod"
+title: "Complete Fire Red Upgrade - Mod"
 categoria: "Mod de jogo"
 stack: "C"
 status: "Em progresso"

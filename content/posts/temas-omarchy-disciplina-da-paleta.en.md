@@ -12,14 +12,14 @@ screenshot.
 
 ## What exists today
 
-- **Quatre** — Tokyo Night lit by Quatre's lime green.
-- **Jellypine Night** — Tokyo Night, Rosé Pine and Jellybeans in one palette.
-- **MangoPi** — light, Material Design 2, with mango.
-- **Aqua Ink** — light, with Aqua light and comic-book ink.
-- **Breath of the Wild** — Hyrule night and Sheikah cyan.
-- **Adventure Time** — dark, over the palette Gogh already catalogued.
-- **Tokyo Night ++** — the base, with contrast tweaks.
-- **Omakase** — macOS Sequoia colours over the Golden Tails wallpaper.
+- **Quatre**: Tokyo Night lit by Quatre's lime green.
+- **Jellypine Night**: Tokyo Night, Rosé Pine and Jellybeans in one palette.
+- **MangoPi**: light, Material Design 2, with mango.
+- **Aqua Ink**: light, with Aqua light and comic-book ink.
+- **Breath of the Wild**: Hyrule night and Sheikah cyan.
+- **Adventure Time**: dark, over the palette Gogh already catalogued.
+- **Tokyo Night ++**: the base, with contrast tweaks.
+- **Omakase**: macOS Sequoia colours over the Golden Tails wallpaper.
 
 Each one has `preview.png`, a documented palette and an install command. All are
 generated from one `colors.toml`, not from ten hand-edited files.
@@ -51,14 +51,14 @@ for each game mood. Aqua Ink has four animated ones. Adventure Time has a pair
 that swaps between day and night.
 
 At the same time, a pretty wallpaper with bad contrast ruins the theme. If the
-terminal text disappears over the image, the theme is wrong.
+terminal text disappears over the image, the theme needs adjusting.
 
 ## On characters and licences
 
 Several themes mention a character: Quatre, Link, Jake and Finn. I use colour and
 reference, not third-party art. The wallpaper is made for the theme, with a
 clear licence, and the character name appears as inspiration, not as an official
-product. That is not boring legal detail: it is what lets the theme stay
+product. It may look like a legal detail, but it is what lets the theme stay
 published.
 
 ## Distribution is the theme

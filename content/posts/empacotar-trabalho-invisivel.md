@@ -20,7 +20,7 @@ CoreFloat (servidor) estão planejados.
 
 Imagem atômica muda a lógica. Você não conserta o sistema no lugar; você gera
 outra imagem. Para a máquina de outra pessoa isso é ótimo: se a atualização dá
-errado, é só voltar. Para quem desenvolve é mais chato: o teste não termina no
+errado, é só voltar. Para quem desenvolve dá mais trabalho: o teste não termina no
 build, termina na máquina de verdade. Aceitei o acordo.
 
 O laboratório não tem empresa, patrocínio nem anúncio. É um mantenedor e um
@@ -54,7 +54,7 @@ que em qualquer aula. Não é bonito. É útil.
 
 Distro não é wallpaper com nome. É decisão sobre o que quebra, para quem, e com
 qual mensagem de erro. Quem só troca o tema e chama de distro está fazendo
-tema — o que também é válido, mas é outro trabalho.
+tema, o que também é válido, mas é outro trabalho.
 
 O trabalho invisível é o que eu quero continuar fazendo. Quando ele está bem
 feito, ninguém nota. É exatamente o ponto.

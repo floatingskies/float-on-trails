@@ -105,9 +105,9 @@ El código de los cuatro está en GitHub:
 - [Unity 7](https://github.com/floatingskies/Unity-7)
 - [Windows Vista](https://github.com/floatingskies/Windows-Vista)
 
-El blog también cambió de ropa: esta página ahora usa un estilo inspirado en
-Aqua, con rayas, botones de gel y barra azul. Es la misma idea del tema
-Leopard, llevada a la web.
+El blog también cambió de ropa: esta página ahora usa un estilo inspirado en el
+blog de Linux Mint y en el de Clement Lefebvre, con barra verde, papel claro y
+títulos en serif. Es la misma idea de tema, llevada a la web.
 
 ## Lo que construí en el medio
 

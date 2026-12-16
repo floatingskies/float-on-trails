@@ -1,7 +1,11 @@
-# Float on Trails
+# Azzy's Blog
 
-Blog pessoal de Ariel "Azzy" Closs Novais (FloatingSkies), feito com
+Blog de Ariel "Azzy" Closs Novais (FloatingSkies): ajuda com Linux e drivers,
+cobertura de sistemas operacionais, retrospectivas de versões antigas, nostalgia
+e os apps e projetos que ele desenvolve. Feito com
 [Python on Trails](https://github.com/floatingskies/trails-and-rush).
+
+Idiomas: português, inglês e espanhol.
 
 ## Estrutura
 

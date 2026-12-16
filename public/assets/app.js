@@ -4,7 +4,7 @@
   "use strict";
 
   var path = window.location.pathname.replace(/\/+$/, "") || "/";
-  var links = document.querySelectorAll(".nav a");
+  var links = document.querySelectorAll("#site-navigation a");
 
   links.forEach(function (link) {
     var url;

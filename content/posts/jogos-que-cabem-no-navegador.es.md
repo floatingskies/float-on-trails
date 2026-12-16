@@ -7,7 +7,7 @@ summary: "Rubydung, Surfn, Float Sandbox: por qué sigo haciendo juegos en HTML,
 ---
 
 Mi primer contacto con la programación fue hacer juegos. Después fue trabajo,
-después proyecto de fin de semana — y sigue siendo lo que más me gusta construir.
+después proyecto de fin de semana. Sigue siendo lo que más me gusta construir.
 La diferencia es el objetivo: hoy hago juegos que abren en el navegador.
 
 ## Por qué el navegador

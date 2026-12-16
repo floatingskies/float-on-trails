@@ -27,7 +27,7 @@ uso. É a diferença entre uma paleta e um tema.
 ## O caso do Omarchy
 
 O Omarchy traz um jeito de distribuir tema: uma pasta com cores, fonte, wallpaper
-e os arquivos de cada aplicativo. Eu publiquei várias variações — Adventure Time,
+e os arquivos de cada aplicativo. Eu publiquei várias variações: Adventure Time,
 Quatre, Omakase, Floatiki Aero, Jellypine Night, MangoPi, Aqua Ink e uma versão
 estendida do Tokyo Night.
 
@@ -46,7 +46,7 @@ Cada peça tem limite técnico. O tema é o acordo entre elas.
 Também mantenho temas fora do Omarchy: os quatro temas para Cinnamon 6.8 do Linux
 Mint 27 (OS X Leopard, OS X Yosemite, Unity 7 e Windows Vista), um tema retrô para
 BigLinux, um Aero para Plasma e um conjunto de ícones Material. Cada um existe
-porque o desktop que eu estava usando tinha uma lacuna real — tema quebrado,
+porque o desktop que eu estava usando tinha uma lacuna real: tema quebrado,
 contraste ruim, ícone faltando.
 
 Tema não é só gosto. É manutenção: quando a biblioteca muda o nome de um seletor,

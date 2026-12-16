@@ -18,7 +18,7 @@ no tracker.
 ## The decision that defines the project
 
 Every conversion tool on the web wants an account. Send a file to an unknown
-server, wait, download it and still see an ad — for a task the browser itself
+server, wait, download it and still see an ad, all for a task the browser itself
 can do. I did not want that in my daily use, so I did not put it in my program.
 
 What it costs:
@@ -55,11 +55,11 @@ person changes the tool to fit their habit, not the content.
 
 The 5.x base is documented in `docs/architecture-5x.md`. What matters:
 
-- **Shared tokens** — colour, space and type in one place.
-- **Command registry and action bus** — every button calls the same layer, so
+- **Shared tokens**: colour, space and type in one place.
+- **Command registry and action bus**: every button calls the same layer, so
   shortcut, menu and palette do the same thing.
-- **Workspace preferences** — the profile is data, not code.
-- **Layout hooks** — the preset adapts the screen without duplicating HTML.
+- **Workspace preferences**: the profile is data, not code.
+- **Layout hooks**: the preset adapts the screen without duplicating HTML.
 
 None of this is my invention. It is the minimum so a large program does not turn
 into spaghetti. The difference is that I write it in a file before writing the

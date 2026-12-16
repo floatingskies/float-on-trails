@@ -12,14 +12,14 @@ aparece no screenshot.
 
 ## O que existe hoje
 
-- **Quatre** — Tokyo Night iluminado pelo verde-limão do Quatre.
-- **Jellypine Night** — Tokyo Night, Rosé Pine e Jellybeans na mesma paleta.
-- **MangoPi** — claro, Material Design 2, com manga.
-- **Aqua Ink** — claro, com a luz do Aqua e tinta de quadrinho.
-- **Breath of the Wild** — noite de Hyrule e ciano Sheikah.
-- **Adventure Time** — escuro, sobre a paleta que o Gogh já catalogou.
-- **Tokyo Night ++** — a base, com ajustes de contraste.
-- **Omakase** — as cores do macOS Sequoia sobre o wallpaper Golden Tails.
+- **Quatre**: Tokyo Night iluminado pelo verde-limão do Quatre.
+- **Jellypine Night**: Tokyo Night, Rosé Pine e Jellybeans na mesma paleta.
+- **MangoPi**: claro, Material Design 2, com manga.
+- **Aqua Ink**: claro, com a luz do Aqua e tinta de quadrinho.
+- **Breath of the Wild**: noite de Hyrule e ciano Sheikah.
+- **Adventure Time**: escuro, sobre a paleta que o Gogh já catalogou.
+- **Tokyo Night ++**: a base, com ajustes de contraste.
+- **Omakase**: as cores do macOS Sequoia sobre o wallpaper Golden Tails.
 
 Cada um tem `preview.png`, paleta documentada e comando de instalação. Todos são
 gerados a partir de um `colors.toml`, não de dez arquivos editados à mão.
@@ -51,14 +51,14 @@ cada humor de jogo. No Aqua Ink são quatro animados. No Adventure Time é um pa
 que troca entre dia e noite.
 
 Ao mesmo tempo, papel de parede bonito com contraste ruim arruína o tema. Se o
-texto do terminal desaparece sobre a imagem, o tema está errado.
+texto do terminal desaparece sobre a imagem, vale ajustar o tema.
 
 ## Sobre personagem e licença
 
 Vários temas citam personagem: Quatre, Link, Jake e Finn. Eu uso cor e
 referência, não arte de terceiro. O wallpaper é feito para o tema, com licença
 clara, e o nome do personagem aparece como inspiração, não como produto oficial.
-Não é detalhe jurídico chato: é o que permite o tema continuar publicado.
+Embora pareça um detalhe jurídico, é o que permite o tema continuar publicado.
 
 ## Distribuição é o tema
 

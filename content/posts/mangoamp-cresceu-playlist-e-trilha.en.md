@@ -45,7 +45,7 @@ The idea is simple: if a good song played, you can find the name later.
 Next to the playlist there is now a small window with the song under the
 cursor: artist, title, the station that played it and the hour it started.
 
-The announced title is split at the first dash, so "Philanthrope — Bloom"
+The announced title is split at the first dash, so "Philanthrope - Bloom"
 becomes a separate artist and title. Every playlist line keeps its station, so
 the panel stays right after a channel change.
 

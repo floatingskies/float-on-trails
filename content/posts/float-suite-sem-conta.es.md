@@ -18,7 +18,7 @@ sin nube, sin anuncios, sin rastreadores.
 ## La decisión que define el proyecto
 
 Toda herramienta de conversión en la web quiere una cuenta. Mandar un archivo a
-un servidor desconocido, esperar, bajar y encima ver un anuncio — para una tarea
+un servidor desconocido, esperar, bajar y encima ver un anuncio, todo eso para una tarea
 que el propio navegador hace. No quería eso en mi uso diario, así que no lo puse
 en mi programa.
 
@@ -56,11 +56,11 @@ la herramienta a su costumbre, no el contenido.
 
 La base 5.x está documentada en `docs/architecture-5x.md`. Lo que importa:
 
-- **Tokens compartidos** — color, espacio y tipografía en un solo lugar.
-- **Registro de comandos y bus de acción** — todo botón llama a la misma capa,
+- **Tokens compartidos**: color, espacio y tipografía en un solo lugar.
+- **Registro de comandos y bus de acción**: todo botón llama a la misma capa,
   así atajo, menú y paleta hacen lo mismo.
-- **Preferencias de espacio de trabajo** — el perfil es dato, no código.
-- **Ganchos de diseño** — el preset adapta la pantalla sin duplicar HTML.
+- **Preferencias de espacio de trabajo**: el perfil es dato, no código.
+- **Ganchos de diseño**: el preset adapta la pantalla sin duplicar HTML.
 
 Nada de esto es invención mía. Es lo mínimo para que un programa grande no
 termine en espagueti. La diferencia es que lo escribo en un archivo antes de

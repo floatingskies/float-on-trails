@@ -17,7 +17,7 @@ not the processor: it is the software layer that assumed everyone has 16 GB of
 RAM and a dedicated GPU.
 
 Every new dependency, every 300 KB framework for a button, every animation that
-runs even when nobody is looking — it all adds up. And the cost is not only
+runs even when nobody is looking. It all adds up. And the cost is not only
 speed. It is access: people who cannot buy a new machine are left out.
 
 ## Light is a design decision
@@ -70,6 +70,6 @@ The era does not define quality. The decision does.
 It changes what I agree to carry, what I choose to build and what I publish.
 
 If the project needs a new machine to run, it is not ready. If it needs an
-account to open, it owes you one. If it needs fibre to load, it is wrong.
+account to open, it owes you one. If it needs fibre to load, it needs a rethink.
 
 Old, but not obsolete. The machine is not the problem.

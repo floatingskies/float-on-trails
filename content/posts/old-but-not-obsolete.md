@@ -17,7 +17,7 @@ não é o processador: é a camada de software que assumiu que todo mundo tem 16
 de RAM e uma GPU dedicada.
 
 Cada dependência nova, cada framework de 300 KB para um botão, cada animação que
-roda mesmo quando ninguém está olhando — tudo isso soma. E o custo não é só
+roda mesmo quando ninguém está olhando. Tudo isso soma. E o custo não é só
 velocidade. É acesso: quem não pode comprar máquina nova fica de fora.
 
 ## Leve é uma decisão de design
@@ -71,7 +71,7 @@ Muda o que eu aceito carregar junto, o que eu escolho construir e o que eu
 publico.
 
 Se o projeto precisa de uma máquina nova para rodar, não está pronto. Se precisa
-de uma conta para abrir, está devendo. Se precisa de fibra para carregar, está
-errado.
+de uma conta para abrir, está devendo. Se precisa de fibra para carregar, vale
+repensar.
 
 Old, but not obsolete. A máquina não é o problema.

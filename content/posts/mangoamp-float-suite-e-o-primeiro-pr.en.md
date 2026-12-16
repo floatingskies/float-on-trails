@@ -114,8 +114,8 @@ reload. Each entry can now have one file per language, and the build uses the
 original when a translation is missing.
 
 That is what let this blog exist in six languages, with 17 posts in each one.
-I also wrote the four Arch and Hyprland TUIs — packages, services, keybinds and
-snapshots — and improved the blocking rules in Quiet.
+I also wrote the four Arch and Hyprland TUIs (packages, services, keybinds and
+snapshots) and improved the blocking rules in Quiet.
 
 I still have dependency PRs open on Float Suite, from Dependabot. I have not
 merged them yet, and I will not pretend I have.
@@ -127,7 +127,7 @@ narayanls was the most honest test Mangoamp has had so far.
 
 If you use one of these programs and miss something, open an issue. Say the
 system and what happened. If you can work on the code, send the PR. The worst
-that can happen is that I ask for a change — and that is a conversation, not a
+that can happen is that I ask for a change, and that is a conversation, not a
 closed door.
 
 Thank you, narayanls.

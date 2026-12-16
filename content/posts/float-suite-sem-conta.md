@@ -18,7 +18,7 @@ nuvem, sem anúncio, sem rastreador.
 ## A decisão que define o projeto
 
 Toda ferramenta de conversão na web quer uma conta. Mandar um arquivo para um
-servidor desconhecido, esperar, baixar e ainda ver anúncio — para uma tarefa que
+servidor desconhecido, esperar, baixar e ainda ver anúncio, tudo isso para uma tarefa que
 o próprio navegador faz. Eu não queria isso no meu uso diário, então não coloquei
 no meu programa.
 
@@ -55,11 +55,11 @@ para o hábito dela, não o conteúdo.
 
 A base 5.x está documentada em `docs/architecture-5x.md`. O que importa:
 
-- **Tokens compartilhados** — cor, espaço e tipografia em um lugar só.
-- **Registro de comandos e barramento de ação** — todo botão chama a mesma
+- **Tokens compartilhados**: cor, espaço e tipografia em um lugar só.
+- **Registro de comandos e barramento de ação**: todo botão chama a mesma
   camada, então atalho, menu e paleta fazem a mesma coisa.
-- **Preferências de workspace** — o perfil é dado, não código.
-- **Ganchos de layout** — o preset adapta a tela sem duplicar HTML.
+- **Preferências de workspace**: o perfil é dado, não código.
+- **Ganchos de layout**: o preset adapta a tela sem duplicar HTML.
 
 Nada disso é invenção minha. É o mínimo para um programa grande não virar
 espaguete. A diferença é que eu escrevo isso em um arquivo antes de escrever o

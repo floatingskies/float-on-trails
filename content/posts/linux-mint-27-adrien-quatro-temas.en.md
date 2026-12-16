@@ -102,9 +102,9 @@ The code for all four is on GitHub:
 - [Unity 7](https://github.com/floatingskies/Unity-7)
 - [Windows Vista](https://github.com/floatingskies/Windows-Vista)
 
-The blog changed too: this page now uses a look inspired by Aqua, with
-pinstripes, gel buttons and a blue bar. It is the same idea as the Leopard
-theme, brought to the web.
+The blog changed too: this page now uses a look inspired by the Linux Mint
+blog and Clement Lefebvre's blog, with a green bar, light paper and serif
+titles. It is the same theme idea, brought to the web.
 
 ## What I built in the meantime
 

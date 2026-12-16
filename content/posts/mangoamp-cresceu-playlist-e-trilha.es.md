@@ -45,7 +45,7 @@ La idea es simple: si sonó una canción buena, puedes encontrar el nombre despu
 Al lado de la playlist ahora hay una ventana pequeña con la canción en foco:
 artista, título, la emisora que la tocó y la hora en que empezó.
 
-El título anunciado se corta en el primer guion, así "Philanthrope — Bloom" queda
+El título anunciado se corta en el primer guion, así "Philanthrope - Bloom" queda
 como artista y título separados. Cada línea de la playlist guarda su emisora, y
 la ventana sigue correcta después de cambiar de canal.
 

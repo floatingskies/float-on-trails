@@ -113,8 +113,8 @@ recarga ao vivo. Cada entrada agora pode ter um arquivo por idioma, e o build
 usa o original quando a tradução falta.
 
 Foi isso que deixou este blog existir em seis idiomas, com 17 posts em cada um.
-Também escrevi os quatro TUIs de Arch e Hyprland — packages, services, keybinds
-e snapshots — e melhorei as regras de bloqueio do Quiet.
+Também escrevi os quatro TUIs de Arch e Hyprland (packages, services, keybinds
+e snapshots) e melhorei as regras de bloqueio do Quiet.
 
 Ainda tenho PRs de dependência abertos no Float Suite, do Dependabot. Não os
 juntei ainda, e não vou fingir que sim.
@@ -126,6 +126,6 @@ narayanls foi o teste mais honesto que o Mangoamp teve até hoje.
 
 Se você usa algum desses programas e sente falta de algo, abra um issue. Diga
 o sistema e o que aconteceu. Se souber mexer no código, mande o PR. O pior que
-pode acontecer é eu pedir uma mudança — e isso é conversa, não porta fechada.
+pode acontecer é eu pedir uma mudança, e isso é conversa, não porta fechada.
 
 Obrigado, narayanls.

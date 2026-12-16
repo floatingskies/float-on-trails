@@ -85,7 +85,7 @@ Olhando a lista, o padrão é claro: eu construo ferramentas que não pedem
 permissão. Sem conta, sem assinatura, sem telemetria, sem servidor no meio. O
 software roda na máquina da pessoa e o dado fica lá.
 
-Não é cruzada contra empresa. É escolha de custo. Cada login é uma porta que pode
+Não é uma briga contra empresas. É uma escolha de custo. Cada login é uma porta que pode
 fechar; cada servidor é uma conta que pode acabar. Uma pasta de arquivos estáticos
 e um binário pequeno duram mais do que o modelo de negócio que os criou.
 

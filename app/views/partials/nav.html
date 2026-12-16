@@ -1,17 +1,31 @@
-<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="brand" href="{{ url('/') }}"><span class="traffic" aria-hidden="true"><i></i><i></i><i></i></span>Float on Trails</a>
-    <nav class="nav" aria-label="{{ t('nav.label') }}">
-      <a href="{{ url('/') }}"{% if page.path_plain == '/' %} class="active" aria-current="page"{% endif %}>{{ t('nav.home') }}</a>
-      <a href="{{ url('/posts') }}"{% if page.path_plain == '/posts' %} class="active" aria-current="page"{% endif %}>{{ t('nav.posts') }}</a>
-      <a href="{{ url('/projetos') }}"{% if page.path_plain == '/projetos' %} class="active" aria-current="page"{% endif %}>{{ t('nav.projects') }}</a>
-      <a href="{{ url('/sobre') }}"{% if page.path_plain == '/sobre' %} class="active" aria-current="page"{% endif %}>{{ t('nav.about') }}</a>
-      <a href="https://github.com/floatingskies" rel="me">{{ t('nav.github') }}</a>
-    </nav>
-    <div class="lang-switch" role="group" aria-label="{{ t('nav.lang') }}">
-      {% for language in languages %}
-      <a href="{{ url(language.url) }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.active %} class="active" aria-current="true"{% endif %}>{{ language.label }}</a>
-      {% endfor %}
+<aside id="secondary" class="sidebar">
+  <header id="masthead" class="site-header" role="banner">
+    <div class="hgroup">
+      <h1 class="site-title"><a href="{{ url('/') }}" rel="home">Azzy's Blog</a></h1>
+      <h2 class="site-description">{{ t('nav.tagline') }}</h2>
     </div>
+    <nav id="site-navigation" class="navigation main-navigation" aria-label="{{ t('nav.label') }}">
+      <ul class="nav-menu">
+        <li><a href="{{ url('/') }}"{% if page.path_plain == '/' %} class="active" aria-current="page"{% endif %}>{{ t('nav.home') }}</a></li>
+        <li><a href="{{ url('/posts') }}"{% if page.path_plain == '/posts' %} class="active" aria-current="page"{% endif %}>{{ t('nav.posts') }}</a></li>
+        <li><a href="{{ url('/projetos') }}"{% if page.path_plain == '/projetos' %} class="active" aria-current="page"{% endif %}>{{ t('nav.projects') }}</a></li>
+        <li><a href="{{ url('/sobre') }}"{% if page.path_plain == '/sobre' %} class="active" aria-current="page"{% endif %}>{{ t('nav.about') }}</a></li>
+        <li><a href="https://github.com/floatingskies" rel="me">{{ t('nav.github') }}</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div id="main-sidebar" class="widget-area" role="complementary">
+    <aside class="widget widget_lang">
+      <h3 class="widget-title">{{ t('nav.lang') }}</h3>
+      <ul class="lang-switch">
+        {% for language in languages %}
+        <li><a href="{{ url(language.url) }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.active %} class="active" aria-current="true"{% endif %}>{{ language.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </aside>
+    <aside class="widget widget_about">
+      <h3 class="widget-title">{{ t('home.about_author') }}</h3>
+      <p>{{ t('footer.name') }}</p>
+    </aside>
   </div>
-</header>
+</aside>

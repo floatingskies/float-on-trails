@@ -7,7 +7,7 @@ summary: "Rubydung, Surfn, Float Sandbox: why I still make games in HTML, CSS an
 ---
 
 My first contact with programming was making games. Then it became work, then a
-weekend project — and it is still what I like building most. The difference is
+weekend project. It is still what I like building most. The difference is
 the target: today I make games that open in the browser.
 
 ## Why the browser
@@ -60,6 +60,6 @@ relationship with the code. It stops being a draft.
 
 I do not promise an engine, an editor or multiplayer. What exists is a folder of
 static files that opens in the browser. If the project grows, it grows; if not,
-it stays as it is — playable.
+it stays as it is: playable.
 
 That is enough. It always was.

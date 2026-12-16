@@ -44,7 +44,7 @@ A ideia é simples: se tocou uma música boa, você consegue achar o nome depois
 Ao lado da playlist agora tem uma janela pequena com a música em foco: artista,
 título, a estação que tocou e a hora em que começou.
 
-O título anunciado é cortado no primeiro travessão, então "Philanthrope — Bloom"
+O título anunciado é cortado no primeiro traço, então "Philanthrope - Bloom"
 vira artista e título separados. Cada linha da playlist guarda a estação dela, e
 a janela continua certa depois de trocar de canal.
 

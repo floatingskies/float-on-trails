@@ -25,7 +25,7 @@ is tiring to use. That is the difference between a palette and a theme.
 ## The Omarchy case
 
 Omarchy has a way to ship a theme: a folder with colours, font, wallpaper and the
-files for each application. I published several variations — Adventure Time,
+files for each application. I published several variations: Adventure Time,
 Quatre, Omakase, Floatiki Aero, Jellypine Night, MangoPi, Aqua Ink and an
 extended Tokyo Night.
 
@@ -44,7 +44,7 @@ Each piece has a technical limit. The theme is the agreement between them.
 I also keep themes outside Omarchy: the four themes for Cinnamon 6.8 on Linux
 Mint 27 (OS X Leopard, OS X Yosemite, Unity 7 and Windows Vista), a retro theme
 for BigLinux, an Aero theme for Plasma and a Material icon set. Each exists
-because the desktop I was using had a real gap — a broken theme, bad contrast, a
+because the desktop I was using had a real gap: a broken theme, bad contrast, a
 missing icon.
 
 A theme is not only taste. It is maintenance: when a library renames a selector,

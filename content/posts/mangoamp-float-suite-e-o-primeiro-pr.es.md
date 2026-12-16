@@ -117,8 +117,8 @@ incremental y recarga en vivo. Cada entrada ahora puede tener un archivo por
 idioma, y el build usa el original cuando falta la traducción.
 
 Eso es lo que dejó existir este blog en seis idiomas, con 17 posts en cada uno.
-También escribí las cuatro TUIs de Arch y Hyprland —packages, services,
-keybinds y snapshots— y mejoré las reglas de bloqueo de Quiet.
+También escribí las cuatro TUIs de Arch y Hyprland (packages, services,
+keybinds y snapshots) y mejoré las reglas de bloqueo de Quiet.
 
 Todavía tengo PRs de dependencias abiertos en Float Suite, de Dependabot. No
 los uní todavía, y no voy a fingir que sí.

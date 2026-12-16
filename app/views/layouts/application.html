@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#141218">
+  <meta name="theme-color" content="#35a854">
   <title>{% block title %}{{ page.title }}{% if page.title != site.title %} · {{ site.title }}{% endif %}{% endblock %}</title>
   <meta name="description" content="{{ page.description }}">
   {% if site.url %}
@@ -24,14 +24,22 @@
   {% for language in languages %}
   <link rel="alternate" hreflang="{{ language.code }}" href="{% if site.url %}{{ (site.url ~ language.url) | safe }}{% else %}{{ url(language.url) }}{% endif %}">
   {% endfor %}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lobster+Two%7CRoboto:400,700%7CRoboto+Slab%7CRoboto+Condensed">
   <link rel="stylesheet" href="{{ url('/assets/style.css') }}">
 </head>
 <body>
-  {% include "partials/nav.html" %}
-  <main class="wrap">
-    {% block content %}{% endblock %}
-  </main>
-  {% include "partials/footer.html" %}
+  <a class="skip-link" href="#primary">{{ t('nav.skip') }}</a>
+  <div id="page">
+    <div class="container">
+      <div class="row">
+        {% include "partials/nav.html" %}
+        <main id="primary" class="site-main" tabindex="-1">
+          {% block content %}{% endblock %}
+        </main>
+      </div>
+    </div>
+    {% include "partials/footer.html" %}
+  </div>
   <script src="{{ url('/assets/app.js') }}" defer></script>
 </body>
 </html>

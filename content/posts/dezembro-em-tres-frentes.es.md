@@ -85,7 +85,7 @@ Mirando la lista, el patrón es claro: construyo herramientas que no piden permi
 Sin cuenta, sin suscripción, sin telemetría, sin servidor en el medio. El software
 corre en la máquina de la persona y el dato se queda ahí.
 
-No es una cruzada contra las empresas. Es una elección de costo. Cada login es una
+No es una pelea contra las empresas. Es una elección de costo. Cada login es una
 puerta que puede cerrarse; cada servidor es una cuenta que puede terminar. Una
 carpeta de archivos estáticos y un binario pequeño duran más que el modelo de
 negocio que los creó.

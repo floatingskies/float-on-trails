@@ -105,9 +105,7 @@ O código dos quatro está no GitHub:
 - [Unity 7](https://github.com/floatingskies/Unity-7)
 - [Windows Vista](https://github.com/floatingskies/Windows-Vista)
 
-O blog também mudou de roupa: esta página agora usa um visual inspirado no
-Aqua, com listras, botões em gel e barra azul. É o mesmo tema do Leopard,
-levado para a web.
+O blog também mudou de roupa: esta página agora usa um visual inspirado no blog do Linux Mint e no do Clement Lefebvre, com barra verde, papel claro e títulos em serifa. É a mesma ideia de tema, levada para a web.
 
 ## O que eu construí nesse meio tempo
 

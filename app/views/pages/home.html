@@ -2,7 +2,7 @@
 
 {% block content %}
 <section class="hero">
-  <p class="eyebrow">[ retro_mode: active · pt_BR · old, but not obsolete ]</p>
+  <p class="eyebrow">{{ t('home.eyebrow') }}</p>
   <h1>{{ t('home.title') }}</h1>
   <p class="lead">{{ t('home.lead') }}</p>
   <p class="hero-links">
@@ -13,11 +13,35 @@
 
 <section class="block">
   <div class="section-head">
+    <h2>{{ t('home.topics_title') }}</h2>
+  </div>
+  <div class="topics">
+    <article class="topic">
+      <h3>{{ t('home.topic1_label') }}</h3>
+      <p>{{ t('home.topic1') }}</p>
+    </article>
+    <article class="topic">
+      <h3>{{ t('home.topic2_label') }}</h3>
+      <p>{{ t('home.topic2') }}</p>
+    </article>
+    <article class="topic">
+      <h3>{{ t('home.topic3_label') }}</h3>
+      <p>{{ t('home.topic3') }}</p>
+    </article>
+    <article class="topic">
+      <h3>{{ t('home.topic4_label') }}</h3>
+      <p>{{ t('home.topic4') }}</p>
+    </article>
+  </div>
+</section>
+
+<section class="block">
+  <div class="section-head">
     <h2>{{ t('home.recent') }}</h2>
     <a class="more" href="{{ url('/posts') }}">{{ t('home.all_posts') }}</a>
   </div>
   <ul class="post-list">
-    {% for post in items[:4] %}
+    {% for post in items[:5] %}
     <li class="post-item">
       <p class="post-meta">
         <time datetime="{{ post.date }}">{{ post.date }}</time>

@@ -1,11 +1,11 @@
-# Site: Float on Trails
+# Site: Azzy's Blog
 base_url = "/"
-title = "Float on Trails"
-description = "Blog pessoal de Ariel \"Azzy\" Closs Novais (FloatingSkies): projetos, Linux, jogos e ferramentas leves."
+title = "Azzy's Blog"
+description = "Azzy's Blog: ajuda com Linux e drivers, cobertura de lançamentos, retrospectivas de sistemas antigos e os apps que o Azzy desenvolve."
 lang = "pt"
 # Absolute address of the published site. `build` writes sitemap.xml and robots.txt.
 url = "https://floatingskies.github.io/float-on-trails"
-languages = ["pt", "en", "es", "ja", "zh", "de"]
+languages = ["pt", "en", "es"]
 default_language = "pt"
 content_language = "pt"
 

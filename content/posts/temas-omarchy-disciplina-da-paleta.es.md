@@ -12,14 +12,14 @@ no sale en la captura.
 
 ## Lo que existe hoy
 
-- **Quatre** — Tokyo Night iluminado por el verde lima de Quatre.
-- **Jellypine Night** — Tokyo Night, Rosé Pine y Jellybeans en una sola paleta.
-- **MangoPi** — claro, Material Design 2, con mango.
-- **Aqua Ink** — claro, con la luz de Aqua y tinta de cómic.
-- **Breath of the Wild** — noche de Hyrule y cian Sheikah.
-- **Adventure Time** — oscuro, sobre la paleta que Gogh ya catalogó.
-- **Tokyo Night ++** — la base, con ajustes de contraste.
-- **Omakase** — los colores de macOS Sequoia sobre el fondo Golden Tails.
+- **Quatre**: Tokyo Night iluminado por el verde lima de Quatre.
+- **Jellypine Night**: Tokyo Night, Rosé Pine y Jellybeans en una sola paleta.
+- **MangoPi**: claro, Material Design 2, con mango.
+- **Aqua Ink**: claro, con la luz de Aqua y tinta de cómic.
+- **Breath of the Wild**: noche de Hyrule y cian Sheikah.
+- **Adventure Time**: oscuro, sobre la paleta que Gogh ya catalogó.
+- **Tokyo Night ++**: la base, con ajustes de contraste.
+- **Omakase**: los colores de macOS Sequoia sobre el fondo Golden Tails.
 
 Cada uno tiene `preview.png`, paleta documentada y comando de instalación. Todos
 se generan desde un `colors.toml`, no desde diez archivos editados a mano.
@@ -51,7 +51,7 @@ uno por cada humor de juego. Aqua Ink tiene cuatro animados. Adventure Time
 tiene un par que cambia entre día y noche.
 
 Al mismo tiempo, un fondo lindo con mal contraste arruina el tema. Si el texto de
-la terminal desaparece sobre la imagen, el tema está mal.
+la terminal desaparece sobre la imagen, conviene ajustar el tema.
 
 ## Sobre personajes y licencia
 

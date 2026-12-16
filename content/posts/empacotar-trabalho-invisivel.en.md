@@ -54,7 +54,7 @@ than in any class. It is not pretty. It is useful.
 
 A distro is not a wallpaper with a name. It is a decision about what breaks,
 for whom, and with which error message. Changing only the theme and calling it
-a distro is making a theme — which is also valid, but it is another job.
+a distro is making a theme, which is also valid, but it is another job.
 
 Invisible work is what I want to keep doing. When it is done well, nobody
 notices. That is exactly the point.

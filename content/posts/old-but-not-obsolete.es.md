@@ -71,6 +71,6 @@ hostil. La época no define la calidad. La decisión la define.
 Cambia lo que acepto cargar, lo que elijo construir y lo que publico.
 
 Si el proyecto necesita una máquina nueva para correr, no está listo. Si necesita
-una cuenta para abrir, está en deuda. Si necesita fibra para cargar, está mal.
+una cuenta para abrir, está en deuda. Si necesita fibra para cargar, vale la pena repensarlo.
 
 Old, but not obsolete. La máquina no es el problema.

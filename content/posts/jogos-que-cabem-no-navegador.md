@@ -7,7 +7,7 @@ summary: "Rubydung, Surfn, Float Sandbox: por que eu ainda faço jogo em HTML, C
 ---
 
 Meu primeiro contato com programação foi fazendo jogo. Depois virou trabalho,
-depois virou projeto de fim de semana — e continua sendo o que eu mais gosto de
+depois virou projeto de fim de semana. Continua sendo o que eu mais gosto de
 construir. A diferença é o alvo: hoje eu faço jogo que abre no navegador.
 
 ## Por que o navegador
@@ -60,6 +60,6 @@ código. Deixa de ser rascunho.
 
 Não prometo engine, editor nem multijogador. O que existe é uma pasta de arquivos
 estáticos que abre no navegador. Se o projeto crescer, cresce; se não, fica como
-está — jogável.
+está: jogável.
 
 Isso é suficiente. Sempre foi.
